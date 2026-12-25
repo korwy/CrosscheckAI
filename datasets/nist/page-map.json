@@ -1,0 +1,21 @@
+{
+  "NIST-800-63B-2017-excerpt.pdf": [
+    {
+      "subset_page": 1,
+      "original_pdf": "old.pdf",
+      "original_page": 24
+    },
+    {
+      "subset_page": 2,
+      "original_pdf": "old.pdf",
+      "original_page": 25
+    }
+  ],
+  "NIST-800-63B-4-2025-excerpt.pdf": [
+    {
+      "subset_page": 1,
+      "original_pdf": "new.pdf",
+      "original_page": 25
+    }
+  ]
+}
