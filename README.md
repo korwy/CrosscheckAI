@@ -54,7 +54,15 @@ CROSSCHECKAI_PROVIDER=mock uv run --locked claimscope ui
 - [Benchmark results](benchmarks/REPORT.md) compare execution modes on labeled examples.
 - [Archived Google comparison](work/google-plan.md) shows the critical path, task timings and token use.
 
-The repository includes the source, tests, synthetic datasets, NIST regression fixtures, benchmark results and the Multi100 archives. The class slides, student report and original third-party demo documents are distributed separately.
+## Demo files and archived evidence
+
+To inspect the Google comparison shown in the recording, open the [2023 excerpt](datasets/demo/google-emissions/google-emissions-core-2023.pdf) and the [2024 excerpt](datasets/demo/google-emissions/google-emissions-core-2024.pdf). The [archived SQLite database](evidence/archive/google/claimscope.sqlite3) contains all 15 completed tasks and the three recorded approvals. There are 162 findings awaiting review. Use the [inspection queries](work/google-plan.md#inspect-the-archived-run) to check the saved state.
+
+- [Apple and Google reports](datasets/demo) include the annual filing and environmental reports used as source material. [Google emissions excerpts](datasets/demo/google-emissions) provide shorter inputs. The repository copy of Apple’s 2024 environmental report uses compressed images. All 113 pages retain the original extracted text, page dimensions and links.
+- The [blood pressure](datasets/demo/blood-pressure) and [paracetamol](datasets/demo/paracetamol) text samples identify their original publishers and URLs. These documents are inputs for comparison exercises.
+- The [historical hook and schema checks](evidence/Yerel_kanca_ve_sema_kontrolu.txt) come from the recorded version. Its reference to Test_sonuclari.txt corresponds to [the archived verification log](evidence/verification.txt).
+
+The class slides and student report are distributed separately.
 
 ## Live model setup
 

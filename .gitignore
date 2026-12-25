@@ -25,7 +25,14 @@ __pycache__/
 *.db
 /build/
 /dist/
-/datasets/demo/
+/datasets/demo/**
+!/datasets/demo/*.pdf
+!/datasets/demo/google-emissions/
+!/datasets/demo/google-emissions/*.pdf
+!/datasets/demo/blood-pressure/
+!/datasets/demo/blood-pressure/*.txt
+!/datasets/demo/paracetamol/
+!/datasets/demo/paracetamol/*.txt
 /presentation/
 /report.json
 /local-mock.json
