@@ -1,0 +1,17 @@
+policy|Travel reimbursement ceiling|Airfare reimbursement is capped at $600 per trip.|Meal expense documentation|Hotel bills must be submitted with the claim.
+policy|Visitor badge validity|An employee access card expires after one year.|Remote work eligibility|Contractors may work remotely with written approval.
+education|Lab attendance threshold|The lecture attendance minimum is 70%.|Exam retake limit|A student may repeat the course twice.
+education|Scholarship income cap|The scholarship pays up to $5,000 annually.|Thesis word limit|The abstract may contain 300 words.
+employment|Annual leave entitlement|Part-time staff receive ten vacation days per year.|Overtime approval|Managers must approve business travel in advance.
+employment|Pension enrollment age|Pension contributions start after six months.|Training reimbursement cap|The travel allowance is $1,200 annually.
+legal|Appeal filing window|A response to the appeal is due within 20 days.|Liability ceiling|The buyer's liability is capped at $100,000.
+legal|Contract notice method|Invoices must be sent by email.|Agreement renewal term|The initial contract term is two years.
+technical|Cache entry lifetime|The browser cache expires after 60 seconds.|Session idle timeout|An absolute session expires after eight hours.
+technical|Upload size limit|Downloads are limited to 10 MB.|Retry count|The server allows five concurrent requests.
+technical|Audit log encryption|Audit logs are encrypted in transit.|Backup schedule|Database backups are retained for seven days.
+policy|Yemek masrafı sınırı|Günlük ulaşım masrafı en fazla 400 TL olabilir.|Visitor parking fee|Employees park for free.
+education|Sınav süresi|The midterm lasts 90 minutes.|Attendance exemption|Students on medical leave may defer the exam.
+employment|Yıllık izin hakkı|Part-time employees get ten days of annual leave.|Fazla mesai ücreti|Overtime requires written approval.
+legal|İtiraz süresi|The response to an appeal is due within 14 days.|Dispute venue|Disputes must be heard in London.
+technical|Yedekleme sıklığı|Database snapshots are taken every hour.|API page size|The API accepts 100 requests per minute.
+technical|Compression enabled|Compression is enabled for imports.|Upload size limit|An entire batch may be 100 MB.

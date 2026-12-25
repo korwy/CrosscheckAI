@@ -1,0 +1,40 @@
+policy|Travel reimbursement ceiling|Hotel claims are capped at $180 per night.|Lodging allowance limit|The nightly room rate reimbursed cannot exceed $200.
+policy|Visitor badge validity|A visitor pass expires at the end of the day.|Guest pass duration|Temporary visitor badges remain valid for two days.
+policy|Meal receipt requirement|Receipts are required for meal expenses over $25.|Meal expense documentation|Meals costing more than $30 must have a receipt.
+policy|Remote work eligibility|Probationary staff may not work remotely.|Telework during probation|Employees can work from home while on probation.
+policy|Record retention period|Expense records are kept for seven years.|Expense file retention|The retention period for expense files is five years.
+policy|Weekend parking access|Staff may use the garage on weekends.|Saturday and Sunday parking|The garage is closed to employees on weekends.
+education|Lab attendance threshold|Students need 80% attendance to pass the lab.|Laboratory minimum attendance|Passing the laboratory requires attendance at 90% of sessions.
+education|Exam retake limit|A failed final may be retaken once.|Final exam resit attempts|Students have two resit opportunities for the final.
+education|Scholarship income cap|Household income must be below $45,000 for the award.|Award household earnings threshold|Applicants qualify only if family earnings are under $50,000.
+education|Thesis word limit|The dissertation may contain up to 12,000 words.|Maximum thesis length|Theses must be no longer than 15,000 words.
+education|Course withdrawal deadline|Students can withdraw until October 10.|Last day to drop course|The withdrawal cutoff is October 15.
+education|Library borrowing allowance|Undergraduates may borrow six books at once.|Undergraduate checkout limit|Each undergraduate can check out up to eight books.
+employment|Annual leave entitlement|Full-time staff receive  twenty days of annual leave.|Vacation allowance|Employees working full time get 25 vacation days per year.
+employment|Overtime approval|Managers must approve overtime in advance.|Prior authorization for extra hours|Employees need their manager's approval before working overtime.
+employment|Notice during probation|A probationary employee owes one week's notice.|Probation resignation notice|Staff leaving during probation must give two weeks' notice.
+employment|Pension enrollment age|Employees aged 21 or older are enrolled automatically.|Automatic pension eligibility age|Automatic enrollment starts at age 22.
+employment|Training reimbursement cap|The firm reimburses up to $900 in training costs annually.|Annual training expense allowance|Staff can claim up to $1,200 per year for training.
+employment|Shift swap approval|Supervisors must approve all shift swaps.|Approval for exchanging shifts|Workers may exchange shifts without supervisor approval.
+legal|Appeal filing window|An appeal must be filed within 30 days of service.|Deadline to lodge appeal|The party has 45 days after service to appeal.
+legal|Contract notice method|Termination notices must be sent by registered mail.|Delivery of termination notices|The agreement requires registered post for termination notices.
+legal|Liability ceiling|The supplier's liability is limited to $100,000.|Supplier damages cap|The supplier is liable for no more than $150,000.
+legal|Agreement renewal term|The agreement renews for one year automatically.|Automatic renewal duration|The contract automatically renews for two years.
+legal|Confidentiality survival|Confidentiality obligations survive termination for three years.|Post-termination secrecy period|The duty of confidentiality continues for five years after termination.
+legal|Dispute venue|Disputes must be heard in Bristol.|Forum for disputes|The contract names Bristol as the place to hear disputes.
+technical|Cache entry lifetime|Cached search results expire after 60 seconds.|Search cache TTL|Search cache entries live for 120 seconds.
+technical|Upload size limit|A single upload can be at most 10 MB.|Maximum file upload size|The per-file upload limit is 20 MB.
+technical|Session idle timeout|An idle session expires after 15 minutes.|Inactive session expiry|Sessions expire after 30 minutes of inactivity.
+technical|Retry count|The client retries a failed request three times.|Request retry attempts|The client makes five retries after a failed request.
+technical|Audit log encryption|Audit logs are encrypted at rest.|Encryption of stored audit logs|Stored audit logs are not encrypted.
+technical|Backup schedule|The database is backed up every night.|Database backup frequency|A database backup runs nightly.
+policy|Yemek masrafı sınırı|Günlük yemek masrafı en fazla 400 TL olabilir.|Daily meal expense cap|The daily meal allowance is capped at 500 lira.
+policy|Visitor parking fee|Visitors pay 50 lira to park.|Ziyaretçi otopark ücreti|Ziyaretçiler otopark için 60 lira öder.
+education|Sınav süresi|Final sınavı 90 dakika sürer.|Final exam duration|The final exam lasts 120 minutes.
+education|Attendance exemption|Students on medical leave are exempt from attendance.|Sağlık izninde devam zorunluluğu|Sağlık iznindeki öğrenciler devam zorunluluğundan muaf değildir.
+employment|Yıllık izin hakkı|Çalışanların yıllık izin hakkı 20 gündür.|Annual leave entitlement|Employees get 22 days of annual leave.
+employment|Overtime pay rate|Overtime is paid at 1.5 times the hourly rate.|Fazla mesai ücreti|Fazla mesai ücreti saatlik ücretin iki katıdır.
+legal|İtiraz süresi|İtiraz tebliğden itibaren 14 gün içinde yapılır.|Appeal deadline after notification|An appeal must be lodged within 14 days of notification.
+technical|Yedekleme sıklığı|Veritabanı her 6 saatte bir yedeklenir.|Database backup frequency|Database backups run every 12 hours.
+technical|API page size|The API returns 100 records per page by default.|Varsayılan API sayfa boyutu|API varsayılan olarak sayfa başına 50 kayıt döndürür.
+technical|Compression enabled|Compression is disabled for exports.|Dışa aktarma sıkıştırması|Dışa aktarmalarda sıkıştırma kapalıdır.
