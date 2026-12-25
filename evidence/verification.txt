@@ -1,0 +1,19 @@
+Linux, Python 3.12.16, clean project install. Temporary paths shortened.
+
+Running python scripts/prepare_model.py
+model.safetensors verified
+tokenizer.json verified
+MiniLM 1110a243fdf4706b3f48f1d95db1a4f5529b4d41 ready
+Running python -m pytest -q -rs
+........................................................................ [ 51%]
+....................................................................     [100%]
+140 passed in 19.80s
+Running ruff check claimscope tests benchmarks scripts
+All checks passed!
+Running mypy --check-untyped-defs claimscope
+Success: no issues found in 19 source files
+Running uv build --wheel --out-dir <temporary-build-directory>
+Building wheel...
+Successfully built <temporary-build-directory>/claimscope-0.1.0-py3-none-any.whl
+
+CLI smoke check from the runbook passed. Four premature exports were blocked. After four simulated approvals the CLI exported the four campus findings.

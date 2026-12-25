@@ -1,0 +1,58 @@
+{
+  "scope": "Offline development replay of archived claims and verdicts. No new model calls.",
+  "claims": 5277,
+  "baseline": {
+    "candidate_pairs": 151,
+    "correct": 92,
+    "micro": {
+      "precision": 0.6093,
+      "recall": 0.92,
+      "f1": 0.7331
+    },
+    "known_topics": 100,
+    "extra_predictions": 51,
+    "contradiction": {
+      "true_positive": 40,
+      "false_positive": 0,
+      "false_negative": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "uncertainty_flags": 0,
+    "new_pairs_without_archived_answers": 0
+  },
+  "replay": {
+    "candidate_pairs": 100,
+    "correct": 100,
+    "micro": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "known_topics": 100,
+    "extra_predictions": 0,
+    "contradiction": {
+      "true_positive": 40,
+      "false_positive": 0,
+      "false_negative": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "uncertainty_flags": 8,
+    "new_pairs_without_archived_answers": 0
+  },
+  "matching_seconds": [
+    20.8623,
+    7.3575,
+    6.7408
+  ],
+  "median_matching_seconds": 7.3575,
+  "scope_of_token_count": "o200k_base on assessment DATA JSON only, both roles. Excludes instructions, extraction, reasoning and model outputs.",
+  "original_assessment_data_tokens": 206930,
+  "repacked_assessment_data_tokens": 75754,
+  "data_reduction_percent": 63.39,
+  "original_assessment_calls": 30,
+  "planned_assessment_calls": 30
+}

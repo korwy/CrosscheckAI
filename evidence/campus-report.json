@@ -1,0 +1,131 @@
+{
+  "findings": [
+    {
+      "id": "f-3a700a379e679946a950",
+      "left": {
+        "doc": "campus-1.txt",
+        "ref": "paragraph:1",
+        "quote": "Opening: The hall opens on May 1, 2025.",
+        "topic": "opening"
+      },
+      "right": {
+        "doc": "campus-2.txt",
+        "ref": "paragraph:1",
+        "quote": "Opening: The hall opens on 2025-05-01.",
+        "topic": "opening"
+      },
+      "label": "CONSISTENT",
+      "reason": "Deterministic fixture comparison.",
+      "verified": true,
+      "verification": "Deterministic fixture comparison.",
+      "flagged": false,
+      "decision": "approved"
+    },
+    {
+      "id": "f-ca1c200da173d93f13a3",
+      "left": {
+        "doc": "campus-2.txt",
+        "ref": "paragraph:1",
+        "quote": "Capacity: Hall capacity is 100 seats.",
+        "topic": "capacity"
+      },
+      "right": {
+        "doc": "campus-1.txt",
+        "ref": "paragraph:1",
+        "quote": "Capacity: Hall capacity is 120 seats.",
+        "topic": "capacity"
+      },
+      "label": "CONTRADICTION",
+      "reason": "Deterministic fixture comparison.",
+      "verified": true,
+      "verification": "Deterministic fixture comparison.",
+      "flagged": false,
+      "decision": "approved"
+    },
+    {
+      "id": "f-8be1ccef5b567175c0d3",
+      "left": {
+        "doc": "campus-2.txt",
+        "ref": "paragraph:1",
+        "quote": "Parking: Scope students: parking permits cost 20 dollars.",
+        "topic": "parking"
+      },
+      "right": {
+        "doc": "campus-1.txt",
+        "ref": "paragraph:1",
+        "quote": "Parking: Scope staff: parking permits cost 40 dollars.",
+        "topic": "parking"
+      },
+      "label": "SCOPE_DIFFERENCE",
+      "reason": "Deterministic fixture comparison.",
+      "verified": true,
+      "verification": "Deterministic fixture comparison.",
+      "flagged": false,
+      "decision": "approved"
+    },
+    {
+      "id": "f-54517d81ff7e92e3fc0d",
+      "left": {
+        "doc": "campus-1.txt",
+        "ref": "paragraph:1",
+        "quote": "Access: Version 1.0: access begins at 08:00.",
+        "topic": "access"
+      },
+      "right": {
+        "doc": "campus-2.txt",
+        "ref": "paragraph:1",
+        "quote": "Access: Version 2.0: access begins at 09:00.",
+        "topic": "access"
+      },
+      "label": "VERSION_DIFFERENCE",
+      "reason": "Deterministic fixture comparison.",
+      "verified": true,
+      "verification": "Deterministic fixture comparison.",
+      "flagged": false,
+      "decision": "approved"
+    }
+  ],
+  "metrics": {
+    "dependency_stages": 3,
+    "estimated_serial_ratio": 0.977,
+    "tokens": 0,
+    "estimated_tokens": 0,
+    "observed_tokens": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "reserved_tokens": 0,
+    "elapsed_seconds": 0.893,
+    "task_seconds": 0.872,
+    "critical_path_seconds": 0.872,
+    "critical_path": [
+      "extract-5bb4a4a9e3e8bc37a705",
+      "match",
+      "compare-9b880f562f4848cca371"
+    ],
+    "slack": {
+      "extract-b78f824e0676eeed7443": 0.0,
+      "extract-5bb4a4a9e3e8bc37a705": 0,
+      "match": 0,
+      "compare-9b880f562f4848cca371": 0,
+      "verify-9b880f562f4848cca371": 0.003
+    },
+    "counts": {
+      "pending": 0,
+      "running": 0,
+      "done": 5,
+      "failed": 0,
+      "blocked": 0
+    }
+  },
+  "state": "complete",
+  "coverage": {
+    "complete": true,
+    "warnings": []
+  },
+  "example": {
+    "provider": "mock",
+    "decisions": "four simulated approvals",
+    "blocked_before_each_approval": true,
+    "source": "datasets/smoke"
+  }
+}

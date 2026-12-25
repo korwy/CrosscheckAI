@@ -1,0 +1,1010 @@
+{
+  "provider": "mock",
+  "dataset": "multi100",
+  "together": true,
+  "modes": {
+    "single": [
+      {
+        "scores": {
+          "support": 100,
+          "correct": 100,
+          "accuracy": 1.0,
+          "micro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "AMBIGUOUS",
+              "predicted": "AMBIGUOUS",
+              "count": 8
+            },
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 25
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 40
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 15
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 12
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 40,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "elapsed_seconds": 11.035,
+        "runs": [
+          {
+            "documents": [
+              "facilities-guide.txt",
+              "membership-terms.txt",
+              "operations-handbook.txt",
+              "safety-policy.txt",
+              "staff-manual.txt",
+              "visitor-faq.txt"
+            ],
+            "state": "review",
+            "unverified_findings": 0,
+            "provider_attempts": 1,
+            "errors": [],
+            "metrics": {
+              "dependency_stages": 1,
+              "estimated_serial_ratio": 0.995,
+              "tokens": 0,
+              "estimated_tokens": 0,
+              "observed_tokens": 0,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "reserved_tokens": 0,
+              "elapsed_seconds": 10.769,
+              "task_seconds": 10.714,
+              "critical_path_seconds": 10.714,
+              "critical_path": [
+                "single"
+              ],
+              "slack": {
+                "single": 0
+              },
+              "counts": {
+                "pending": 0,
+                "running": 0,
+                "done": 1,
+                "failed": 0,
+                "blocked": 0
+              }
+            },
+            "stopped_by": null
+          }
+        ],
+        "efficiency": {
+          "observed_tokens": 0,
+          "correct": 100,
+          "observed_tokens_per_correct": null
+        }
+      },
+      {
+        "scores": {
+          "support": 100,
+          "correct": 100,
+          "accuracy": 1.0,
+          "micro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "AMBIGUOUS",
+              "predicted": "AMBIGUOUS",
+              "count": 8
+            },
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 25
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 40
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 15
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 12
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 40,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "elapsed_seconds": 0.374,
+        "runs": [
+          {
+            "documents": [
+              "facilities-guide.txt",
+              "membership-terms.txt",
+              "operations-handbook.txt",
+              "safety-policy.txt",
+              "staff-manual.txt",
+              "visitor-faq.txt"
+            ],
+            "state": "review",
+            "unverified_findings": 0,
+            "provider_attempts": 1,
+            "errors": [],
+            "metrics": {
+              "dependency_stages": 1,
+              "estimated_serial_ratio": 0.725,
+              "tokens": 0,
+              "estimated_tokens": 0,
+              "observed_tokens": 0,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "reserved_tokens": 0,
+              "elapsed_seconds": 0.159,
+              "task_seconds": 0.115,
+              "critical_path_seconds": 0.115,
+              "critical_path": [
+                "single"
+              ],
+              "slack": {
+                "single": 0
+              },
+              "counts": {
+                "pending": 0,
+                "running": 0,
+                "done": 1,
+                "failed": 0,
+                "blocked": 0
+              }
+            },
+            "stopped_by": null
+          }
+        ],
+        "efficiency": {
+          "observed_tokens": 0,
+          "correct": 100,
+          "observed_tokens_per_correct": null
+        }
+      },
+      {
+        "scores": {
+          "support": 100,
+          "correct": 100,
+          "accuracy": 1.0,
+          "micro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "AMBIGUOUS",
+              "predicted": "AMBIGUOUS",
+              "count": 8
+            },
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 25
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 40
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 15
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 12
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 40,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "elapsed_seconds": 0.332,
+        "runs": [
+          {
+            "documents": [
+              "facilities-guide.txt",
+              "membership-terms.txt",
+              "operations-handbook.txt",
+              "safety-policy.txt",
+              "staff-manual.txt",
+              "visitor-faq.txt"
+            ],
+            "state": "review",
+            "unverified_findings": 0,
+            "provider_attempts": 1,
+            "errors": [],
+            "metrics": {
+              "dependency_stages": 1,
+              "estimated_serial_ratio": 0.722,
+              "tokens": 0,
+              "estimated_tokens": 0,
+              "observed_tokens": 0,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "reserved_tokens": 0,
+              "elapsed_seconds": 0.175,
+              "task_seconds": 0.126,
+              "critical_path_seconds": 0.126,
+              "critical_path": [
+                "single"
+              ],
+              "slack": {
+                "single": 0
+              },
+              "counts": {
+                "pending": 0,
+                "running": 0,
+                "done": 1,
+                "failed": 0,
+                "blocked": 0
+              }
+            },
+            "stopped_by": null
+          }
+        ],
+        "efficiency": {
+          "observed_tokens": 0,
+          "correct": 100,
+          "observed_tokens_per_correct": null
+        }
+      }
+    ],
+    "parallel": [
+      {
+        "scores": {
+          "support": 100,
+          "correct": 100,
+          "accuracy": 1.0,
+          "micro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "AMBIGUOUS",
+              "predicted": "AMBIGUOUS",
+              "count": 8
+            },
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 25
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 40
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 15
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 12
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 40,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "elapsed_seconds": 14.257,
+        "runs": [
+          {
+            "documents": [
+              "facilities-guide.txt",
+              "membership-terms.txt",
+              "operations-handbook.txt",
+              "safety-policy.txt",
+              "staff-manual.txt",
+              "visitor-faq.txt"
+            ],
+            "state": "review",
+            "unverified_findings": 0,
+            "provider_attempts": 71,
+            "errors": [],
+            "metrics": {
+              "dependency_stages": 3,
+              "estimated_serial_ratio": 0.933,
+              "tokens": 0,
+              "estimated_tokens": 0,
+              "observed_tokens": 0,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "reserved_tokens": 0,
+              "elapsed_seconds": 13.992,
+              "task_seconds": 13.055,
+              "critical_path_seconds": 13.035,
+              "critical_path": [
+                "extract-ae7832481c7990a72b36",
+                "match",
+                "verify-e864fcef1e89b40c6ae1"
+              ],
+              "slack": {
+                "extract-36297d8d4a8a0543759f": 0.0,
+                "extract-b36229e6a738cad7a3d6": 0.0,
+                "extract-56604564a589dfc68616": 0.0,
+                "extract-ae7832481c7990a72b36": 0,
+                "extract-f6011c932d24ed77650e": 0.0,
+                "extract-dbed3c0818b8873ed30b": 0.0,
+                "extract-d615ca50f35bae715220": 0.0,
+                "extract-f967742d45335f34a93f": 0.0,
+                "extract-b57fed6b5d50910b264c": 0.0,
+                "extract-f71d554d21ebc7777e25": 0.0,
+                "extract-4af7a8983664bd2e7bfb": 0.0,
+                "extract-cc623e1314bfb095c7f7": 0.0,
+                "extract-a26f24ac4bfa0149ac3f": 0.0,
+                "extract-7ec575f4f26b80a087e3": 0.0,
+                "extract-74b456a0cfbf0d925ecc": 0.0,
+                "extract-f3f30dd2eeb8571827af": 0.0,
+                "extract-b3eef67ee98f88855e1e": 0.0,
+                "extract-283b5d19fef1b07e3d8a": 0.0,
+                "extract-22cbf6bef435da823292": 0.0,
+                "extract-3a863148267b4a4edede": 0.0,
+                "extract-7c415fc1fc9013f1bc1c": 0.0,
+                "extract-e03ac2277f7aa428e614": 0.0,
+                "extract-3e40db59698bfebb9b54": 0.0,
+                "extract-8ae28cc82b562c508e15": 0.0,
+                "extract-45f8b28bb059af091391": 0.0,
+                "extract-b0e367943fc0e9d09ce8": 0.0,
+                "extract-3ac35cda59032af86578": 0.0,
+                "extract-72c6e2a42d34e4699bbf": 0.0,
+                "extract-801e3405c6e4d01b1090": 0.0,
+                "extract-f2e4affc5a5f4ed47798": 0.0,
+                "extract-665f9988d3b1b8e0d038": 0.0,
+                "extract-afd0dd21bb4c545d8f2e": 0.0,
+                "extract-ca2dd0d52ef820629e2f": 0.0,
+                "extract-b0828d530b2d9c3982e3": 0.0,
+                "extract-f914488eb998863fa4b9": 0.0,
+                "extract-bc02eb53a36b49b7a559": 0.0,
+                "extract-17b548ae085f66bae46a": 0.0,
+                "extract-5822a8281039467c1a74": 0.0,
+                "extract-a0ef7d5c9a76e7cfe222": 0.0,
+                "extract-7f262aad19df17dbbe05": 0.0,
+                "extract-dec1a5e36ddb900a583f": 0.0,
+                "match": 0,
+                "compare-7d5f9a0522f80cd961bb": 0.002,
+                "verify-7d5f9a0522f80cd961bb": 0.002,
+                "compare-b04d854013336b2bf005": 0.002,
+                "verify-b04d854013336b2bf005": 0.002,
+                "compare-68f43232da13255203c8": 0.002,
+                "verify-68f43232da13255203c8": 0.002,
+                "compare-c4db3c7e4b57e8bf6a54": 0.002,
+                "verify-c4db3c7e4b57e8bf6a54": 0.002,
+                "compare-30fb0ac110902ad72b68": 0.002,
+                "verify-30fb0ac110902ad72b68": 0.002,
+                "compare-1ba47a8d84f0df39a55f": 0.002,
+                "verify-1ba47a8d84f0df39a55f": 0.002,
+                "compare-0bbf7a0a81afd4729f00": 0.002,
+                "verify-0bbf7a0a81afd4729f00": 0.002,
+                "compare-485d292020f59fde0401": 0.002,
+                "verify-485d292020f59fde0401": 0.002,
+                "compare-38e2ac3dc752f47b2a89": 0.002,
+                "verify-38e2ac3dc752f47b2a89": 0.002,
+                "compare-37883a562f6fe6351eaf": 0.002,
+                "verify-37883a562f6fe6351eaf": 0.002,
+                "compare-b0b2d4027df2a94fda9f": 0.002,
+                "verify-b0b2d4027df2a94fda9f": 0.002,
+                "compare-b93f3b5783d0eb02156e": 0.002,
+                "verify-b93f3b5783d0eb02156e": 0.002,
+                "compare-b4cbeae415168758195d": 0.002,
+                "verify-b4cbeae415168758195d": 0.002,
+                "compare-e864fcef1e89b40c6ae1": 0.002,
+                "verify-e864fcef1e89b40c6ae1": 0,
+                "compare-8aebc7b554ad7d64a075": 0.002,
+                "verify-8aebc7b554ad7d64a075": 0.002
+              },
+              "counts": {
+                "pending": 0,
+                "running": 0,
+                "done": 72,
+                "failed": 0,
+                "blocked": 0
+              }
+            },
+            "stopped_by": null
+          }
+        ],
+        "efficiency": {
+          "observed_tokens": 0,
+          "correct": 100,
+          "observed_tokens_per_correct": null
+        }
+      },
+      {
+        "scores": {
+          "support": 100,
+          "correct": 100,
+          "accuracy": 1.0,
+          "micro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "AMBIGUOUS",
+              "predicted": "AMBIGUOUS",
+              "count": 8
+            },
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 25
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 40
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 15
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 12
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 40,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "elapsed_seconds": 1.422,
+        "runs": [
+          {
+            "documents": [
+              "facilities-guide.txt",
+              "membership-terms.txt",
+              "operations-handbook.txt",
+              "safety-policy.txt",
+              "staff-manual.txt",
+              "visitor-faq.txt"
+            ],
+            "state": "review",
+            "unverified_findings": 0,
+            "provider_attempts": 71,
+            "errors": [],
+            "metrics": {
+              "dependency_stages": 3,
+              "estimated_serial_ratio": 0.081,
+              "tokens": 0,
+              "estimated_tokens": 0,
+              "observed_tokens": 0,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "reserved_tokens": 0,
+              "elapsed_seconds": 1.252,
+              "task_seconds": 0.101,
+              "critical_path_seconds": 0.08,
+              "critical_path": [
+                "extract-283b5d19fef1b07e3d8a",
+                "match",
+                "compare-8aebc7b554ad7d64a075"
+              ],
+              "slack": {
+                "extract-36297d8d4a8a0543759f": 0.002,
+                "extract-b36229e6a738cad7a3d6": 0.002,
+                "extract-56604564a589dfc68616": 0.002,
+                "extract-ae7832481c7990a72b36": 0.002,
+                "extract-f6011c932d24ed77650e": 0.002,
+                "extract-dbed3c0818b8873ed30b": 0.002,
+                "extract-d615ca50f35bae715220": 0.002,
+                "extract-f967742d45335f34a93f": 0.002,
+                "extract-b57fed6b5d50910b264c": 0.002,
+                "extract-f71d554d21ebc7777e25": 0.002,
+                "extract-4af7a8983664bd2e7bfb": 0.002,
+                "extract-cc623e1314bfb095c7f7": 0.002,
+                "extract-a26f24ac4bfa0149ac3f": 0.002,
+                "extract-7ec575f4f26b80a087e3": 0.002,
+                "extract-74b456a0cfbf0d925ecc": 0.002,
+                "extract-f3f30dd2eeb8571827af": 0.002,
+                "extract-b3eef67ee98f88855e1e": 0.002,
+                "extract-283b5d19fef1b07e3d8a": 0,
+                "extract-22cbf6bef435da823292": 0.001,
+                "extract-3a863148267b4a4edede": 0.002,
+                "extract-7c415fc1fc9013f1bc1c": 0.002,
+                "extract-e03ac2277f7aa428e614": 0.002,
+                "extract-3e40db59698bfebb9b54": 0.002,
+                "extract-8ae28cc82b562c508e15": 0.002,
+                "extract-45f8b28bb059af091391": 0.002,
+                "extract-b0e367943fc0e9d09ce8": 0.002,
+                "extract-3ac35cda59032af86578": 0.002,
+                "extract-72c6e2a42d34e4699bbf": 0.002,
+                "extract-801e3405c6e4d01b1090": 0.002,
+                "extract-f2e4affc5a5f4ed47798": 0.002,
+                "extract-665f9988d3b1b8e0d038": 0.002,
+                "extract-afd0dd21bb4c545d8f2e": 0.002,
+                "extract-ca2dd0d52ef820629e2f": 0.002,
+                "extract-b0828d530b2d9c3982e3": 0.002,
+                "extract-f914488eb998863fa4b9": 0.002,
+                "extract-bc02eb53a36b49b7a559": 0.002,
+                "extract-17b548ae085f66bae46a": 0.002,
+                "extract-5822a8281039467c1a74": 0.002,
+                "extract-a0ef7d5c9a76e7cfe222": 0.002,
+                "extract-7f262aad19df17dbbe05": 0.002,
+                "extract-dec1a5e36ddb900a583f": 0.003,
+                "match": 0,
+                "compare-7d5f9a0522f80cd961bb": 0.0,
+                "verify-7d5f9a0522f80cd961bb": 0.001,
+                "compare-b04d854013336b2bf005": 0.001,
+                "verify-b04d854013336b2bf005": 0.001,
+                "compare-68f43232da13255203c8": 0.001,
+                "verify-68f43232da13255203c8": 0.001,
+                "compare-c4db3c7e4b57e8bf6a54": 0.001,
+                "verify-c4db3c7e4b57e8bf6a54": 0.001,
+                "compare-30fb0ac110902ad72b68": 0.001,
+                "verify-30fb0ac110902ad72b68": 0.001,
+                "compare-1ba47a8d84f0df39a55f": 0.001,
+                "verify-1ba47a8d84f0df39a55f": 0.001,
+                "compare-0bbf7a0a81afd4729f00": 0.001,
+                "verify-0bbf7a0a81afd4729f00": 0.001,
+                "compare-485d292020f59fde0401": 0.001,
+                "verify-485d292020f59fde0401": 0.001,
+                "compare-38e2ac3dc752f47b2a89": 0.001,
+                "verify-38e2ac3dc752f47b2a89": 0.001,
+                "compare-37883a562f6fe6351eaf": 0.0,
+                "verify-37883a562f6fe6351eaf": 0.001,
+                "compare-b0b2d4027df2a94fda9f": 0.001,
+                "verify-b0b2d4027df2a94fda9f": 0.001,
+                "compare-b93f3b5783d0eb02156e": 0.0,
+                "verify-b93f3b5783d0eb02156e": 0.001,
+                "compare-b4cbeae415168758195d": 0.001,
+                "verify-b4cbeae415168758195d": 0.001,
+                "compare-e864fcef1e89b40c6ae1": 0.001,
+                "verify-e864fcef1e89b40c6ae1": 0.001,
+                "compare-8aebc7b554ad7d64a075": 0,
+                "verify-8aebc7b554ad7d64a075": 0.0
+              },
+              "counts": {
+                "pending": 0,
+                "running": 0,
+                "done": 72,
+                "failed": 0,
+                "blocked": 0
+              }
+            },
+            "stopped_by": null
+          }
+        ],
+        "efficiency": {
+          "observed_tokens": 0,
+          "correct": 100,
+          "observed_tokens_per_correct": null
+        }
+      },
+      {
+        "scores": {
+          "support": 100,
+          "correct": 100,
+          "accuracy": 1.0,
+          "micro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "AMBIGUOUS",
+              "predicted": "AMBIGUOUS",
+              "count": 8
+            },
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 25
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 40
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 15
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 12
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 40,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "elapsed_seconds": 1.233,
+        "runs": [
+          {
+            "documents": [
+              "facilities-guide.txt",
+              "membership-terms.txt",
+              "operations-handbook.txt",
+              "safety-policy.txt",
+              "staff-manual.txt",
+              "visitor-faq.txt"
+            ],
+            "state": "review",
+            "unverified_findings": 0,
+            "provider_attempts": 71,
+            "errors": [],
+            "metrics": {
+              "dependency_stages": 3,
+              "estimated_serial_ratio": 0.18,
+              "tokens": 0,
+              "estimated_tokens": 0,
+              "observed_tokens": 0,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "reserved_tokens": 0,
+              "elapsed_seconds": 1.03,
+              "task_seconds": 0.185,
+              "critical_path_seconds": 0.167,
+              "critical_path": [
+                "extract-f3f30dd2eeb8571827af",
+                "match",
+                "compare-b4cbeae415168758195d"
+              ],
+              "slack": {
+                "extract-36297d8d4a8a0543759f": 0.0,
+                "extract-b36229e6a738cad7a3d6": 0.0,
+                "extract-56604564a589dfc68616": 0.0,
+                "extract-ae7832481c7990a72b36": 0.0,
+                "extract-f6011c932d24ed77650e": 0.0,
+                "extract-dbed3c0818b8873ed30b": 0.0,
+                "extract-d615ca50f35bae715220": 0.0,
+                "extract-f967742d45335f34a93f": 0.0,
+                "extract-b57fed6b5d50910b264c": 0.0,
+                "extract-f71d554d21ebc7777e25": 0.0,
+                "extract-4af7a8983664bd2e7bfb": 0.0,
+                "extract-cc623e1314bfb095c7f7": 0.0,
+                "extract-a26f24ac4bfa0149ac3f": 0.0,
+                "extract-7ec575f4f26b80a087e3": 0.0,
+                "extract-74b456a0cfbf0d925ecc": 0.0,
+                "extract-f3f30dd2eeb8571827af": 0,
+                "extract-b3eef67ee98f88855e1e": 0.0,
+                "extract-283b5d19fef1b07e3d8a": 0.0,
+                "extract-22cbf6bef435da823292": 0.0,
+                "extract-3a863148267b4a4edede": 0.0,
+                "extract-7c415fc1fc9013f1bc1c": 0.0,
+                "extract-e03ac2277f7aa428e614": 0.0,
+                "extract-3e40db59698bfebb9b54": 0.0,
+                "extract-8ae28cc82b562c508e15": 0.0,
+                "extract-45f8b28bb059af091391": 0.0,
+                "extract-b0e367943fc0e9d09ce8": 0.0,
+                "extract-3ac35cda59032af86578": 0.0,
+                "extract-72c6e2a42d34e4699bbf": 0.0,
+                "extract-801e3405c6e4d01b1090": 0.0,
+                "extract-f2e4affc5a5f4ed47798": 0.0,
+                "extract-665f9988d3b1b8e0d038": 0.0,
+                "extract-afd0dd21bb4c545d8f2e": 0.0,
+                "extract-ca2dd0d52ef820629e2f": 0.0,
+                "extract-b0828d530b2d9c3982e3": 0.0,
+                "extract-f914488eb998863fa4b9": 0.0,
+                "extract-bc02eb53a36b49b7a559": 0.0,
+                "extract-17b548ae085f66bae46a": 0.0,
+                "extract-5822a8281039467c1a74": 0.0,
+                "extract-a0ef7d5c9a76e7cfe222": 0.0,
+                "extract-7f262aad19df17dbbe05": 0.0,
+                "extract-dec1a5e36ddb900a583f": 0.0,
+                "match": 0,
+                "compare-7d5f9a0522f80cd961bb": 0.0,
+                "verify-7d5f9a0522f80cd961bb": 0.0,
+                "compare-b04d854013336b2bf005": 0.0,
+                "verify-b04d854013336b2bf005": 0.0,
+                "compare-68f43232da13255203c8": 0.0,
+                "verify-68f43232da13255203c8": 0.0,
+                "compare-c4db3c7e4b57e8bf6a54": 0.0,
+                "verify-c4db3c7e4b57e8bf6a54": 0.0,
+                "compare-30fb0ac110902ad72b68": 0.001,
+                "verify-30fb0ac110902ad72b68": 0.001,
+                "compare-1ba47a8d84f0df39a55f": 0.0,
+                "verify-1ba47a8d84f0df39a55f": 0.0,
+                "compare-0bbf7a0a81afd4729f00": 0.0,
+                "verify-0bbf7a0a81afd4729f00": 0.0,
+                "compare-485d292020f59fde0401": 0.001,
+                "verify-485d292020f59fde0401": 0.001,
+                "compare-38e2ac3dc752f47b2a89": 0.001,
+                "verify-38e2ac3dc752f47b2a89": 0.001,
+                "compare-37883a562f6fe6351eaf": 0.0,
+                "verify-37883a562f6fe6351eaf": 0.0,
+                "compare-b0b2d4027df2a94fda9f": 0.0,
+                "verify-b0b2d4027df2a94fda9f": 0.001,
+                "compare-b93f3b5783d0eb02156e": 0.0,
+                "verify-b93f3b5783d0eb02156e": 0.0,
+                "compare-b4cbeae415168758195d": 0,
+                "verify-b4cbeae415168758195d": 0.0,
+                "compare-e864fcef1e89b40c6ae1": 0.001,
+                "verify-e864fcef1e89b40c6ae1": 0.0,
+                "compare-8aebc7b554ad7d64a075": 0.0,
+                "verify-8aebc7b554ad7d64a075": 0.0
+              },
+              "counts": {
+                "pending": 0,
+                "running": 0,
+                "done": 72,
+                "failed": 0,
+                "blocked": 0
+              }
+            },
+            "stopped_by": null
+          }
+        ],
+        "efficiency": {
+          "observed_tokens": 0,
+          "correct": 100,
+          "observed_tokens_per_correct": null
+        }
+      }
+    ]
+  },
+  "summary": {
+    "single": {
+      "repeats": 3,
+      "median_elapsed_seconds": 0.374,
+      "median_correct": 100
+    },
+    "parallel": {
+      "repeats": 3,
+      "median_elapsed_seconds": 1.422,
+      "median_correct": 100
+    }
+  }
+}

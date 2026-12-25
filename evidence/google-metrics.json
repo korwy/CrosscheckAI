@@ -1,0 +1,42 @@
+{
+  "dependency_stages": 3,
+  "estimated_serial_ratio": 4.689,
+  "tokens": 356092,
+  "estimated_tokens": 0,
+  "observed_tokens": 356092,
+  "input_tokens": 308423,
+  "output_tokens": 47669,
+  "reserved_tokens": 0,
+  "elapsed_seconds": 197.864,
+  "task_seconds": 927.698,
+  "critical_path_seconds": 186.911,
+  "critical_path": [
+    "extract-aeab8b0989e6d80a0c35",
+    "match",
+    "verify-e391bb4ae24954a18e02"
+  ],
+  "slack": {
+    "extract-1f617011f472ccb887b0": 43.12,
+    "extract-ebcb978d149c95af14dc": 65.159,
+    "extract-2589e748170dd30ff7d4": 33.664,
+    "extract-aeab8b0989e6d80a0c35": 0,
+    "match": 0,
+    "compare-e391bb4ae24954a18e02": 7.789,
+    "verify-e391bb4ae24954a18e02": 0,
+    "compare-c059535bbec659096138": 9.402,
+    "verify-c059535bbec659096138": 3.399,
+    "compare-f6694555886df80ed1ab": 9.103,
+    "verify-f6694555886df80ed1ab": 7.384,
+    "compare-3ba3d9745fce3de6ce96": 3.06,
+    "verify-3ba3d9745fce3de6ce96": 0.09,
+    "compare-8e1ba593cd457ecd6ff7": 61.574,
+    "verify-8e1ba593cd457ecd6ff7": 61.079
+  },
+  "counts": {
+    "pending": 0,
+    "running": 0,
+    "done": 15,
+    "failed": 0,
+    "blocked": 0
+  }
+}
