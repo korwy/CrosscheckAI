@@ -1,0 +1,602 @@
+[
+  {
+    "left": "operations-handbook.txt",
+    "right": "safety-policy.txt",
+    "topic": "Pool capacity",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "membership-terms.txt",
+    "topic": "Pool booking fee",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Pool inspection interval",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "staff-manual.txt",
+    "topic": "Pool opening time",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "visitor-faq.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Sauna capacity",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "safety-policy.txt",
+    "topic": "Sauna booking fee",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Sauna inspection interval",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "safety-policy.txt",
+    "topic": "Sauna opening time",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Gym capacity",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Gym booking fee",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "staff-manual.txt",
+    "topic": "Gym inspection interval",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Gym opening time",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Dance studio capacity",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "visitor-faq.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Dance studio temperature",
+    "label": "AMBIGUOUS"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Dance studio inspection interval",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Dance studio opening time",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "membership-terms.txt",
+    "topic": "Library capacity",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Library booking fee",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Library inspection interval",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Library lighting",
+    "label": "AMBIGUOUS"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "membership-terms.txt",
+    "topic": "Kitchen capacity",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "safety-policy.txt",
+    "topic": "Kitchen booking fee",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "safety-policy.txt",
+    "topic": "Kitchen inspection interval",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "visitor-faq.txt",
+    "right": "safety-policy.txt",
+    "topic": "Kitchen lighting",
+    "label": "AMBIGUOUS"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "membership-terms.txt",
+    "topic": "Cafe capacity",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "staff-manual.txt",
+    "topic": "Cafe booking fee",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "visitor-faq.txt",
+    "right": "membership-terms.txt",
+    "topic": "Cafe inspection interval",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Cafe opening time",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "visitor-faq.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Car park capacity",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "visitor-faq.txt",
+    "right": "staff-manual.txt",
+    "topic": "Car park booking fee",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Car park inspection interval",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "membership-terms.txt",
+    "topic": "Car park opening time",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Garden crowding",
+    "label": "AMBIGUOUS"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "staff-manual.txt",
+    "topic": "Garden booking fee",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "visitor-faq.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Garden inspection interval",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "membership-terms.txt",
+    "topic": "Garden opening time",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Climbing wall capacity",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "safety-policy.txt",
+    "topic": "Climbing wall booking fee",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Climbing wall inspection interval",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Climbing wall opening time",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "staff-manual.txt",
+    "topic": "Music room capacity",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Music room booking fee",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Music room inspection interval",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Music room opening time",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Sports hall capacity",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "safety-policy.txt",
+    "topic": "Sports hall booking fee",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Sports hall noise",
+    "label": "AMBIGUOUS"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Sports hall opening time",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Tennis court capacity",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Tennis court booking fee",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "membership-terms.txt",
+    "topic": "Tennis court inspection interval",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "safety-policy.txt",
+    "topic": "Tennis court opening time",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "staff-manual.txt",
+    "topic": "Spa capacity",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Spa booking fee",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "membership-terms.txt",
+    "topic": "Spa inspection interval",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "membership-terms.txt",
+    "topic": "Spa opening time",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Locker room capacity",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Locker room booking fee",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Locker room inspection interval",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Locker room opening time",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Creche capacity",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "membership-terms.txt",
+    "topic": "Creche booking fee",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Creche inspection interval",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "staff-manual.txt",
+    "topic": "Creche opening time",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Art room capacity",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "membership-terms.txt",
+    "topic": "Art room booking fee",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "safety-policy.txt",
+    "topic": "Art room inspection interval",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "safety-policy.txt",
+    "topic": "Art room opening time",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "visitor-faq.txt",
+    "right": "safety-policy.txt",
+    "topic": "Meeting room capacity",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Meeting room booking fee",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "membership-terms.txt",
+    "topic": "Meeting room inspection interval",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "visitor-faq.txt",
+    "right": "membership-terms.txt",
+    "topic": "Meeting room opening time",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "staff-manual.txt",
+    "topic": "Bike store capacity",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Bike store booking fee",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Bike store inspection interval",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Bike store lighting",
+    "label": "AMBIGUOUS"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Roof terrace capacity",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Roof terrace booking fee",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Roof terrace inspection interval",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "visitor-faq.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Roof terrace opening time",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "membership-terms.txt",
+    "topic": "Squash court capacity",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Squash court booking fee",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "staff-manual.txt",
+    "topic": "Squash court inspection interval",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "visitor-faq.txt",
+    "right": "safety-policy.txt",
+    "topic": "Squash court opening time",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Games room capacity",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "membership-terms.txt",
+    "topic": "Games room booking fee",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "visitor-faq.txt",
+    "right": "membership-terms.txt",
+    "topic": "Games room inspection interval",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "staff-manual.txt",
+    "topic": "Games room lighting",
+    "label": "AMBIGUOUS"
+  },
+  {
+    "left": "visitor-faq.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Reading room capacity",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Reading room booking fee",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "safety-policy.txt",
+    "topic": "Reading room noise",
+    "label": "AMBIGUOUS"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Reading room opening time",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Workshop capacity",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "staff-manual.txt",
+    "topic": "Workshop booking fee",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Workshop inspection interval",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "membership-terms.txt",
+    "topic": "Workshop opening time",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Laundry capacity",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "staff-manual.txt",
+    "topic": "Laundry booking fee",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "visitor-faq.txt",
+    "right": "safety-policy.txt",
+    "topic": "Laundry inspection interval",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "membership-terms.txt",
+    "topic": "Laundry opening time",
+    "label": "CONTRADICTION"
+  }
+]

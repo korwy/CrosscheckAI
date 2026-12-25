@@ -1,0 +1,402 @@
+{
+  "Pool capacity": {
+    "operations-handbook.txt": 18,
+    "safety-policy.txt": 35
+  },
+  "Pool booking fee": {
+    "operations-handbook.txt": 23,
+    "membership-terms.txt": 25
+  },
+  "Pool inspection interval": {
+    "facilities-guide.txt": 7,
+    "operations-handbook.txt": 29
+  },
+  "Pool opening time": {
+    "operations-handbook.txt": 35,
+    "staff-manual.txt": 8
+  },
+  "Sauna capacity": {
+    "visitor-faq.txt": 8,
+    "operations-handbook.txt": 12
+  },
+  "Sauna booking fee": {
+    "membership-terms.txt": 7,
+    "safety-policy.txt": 19
+  },
+  "Sauna inspection interval": {
+    "safety-policy.txt": 34,
+    "facilities-guide.txt": 36
+  },
+  "Sauna opening time": {
+    "staff-manual.txt": 35,
+    "safety-policy.txt": 11
+  },
+  "Gym capacity": {
+    "safety-policy.txt": 18,
+    "visitor-faq.txt": 38
+  },
+  "Gym booking fee": {
+    "membership-terms.txt": 15,
+    "facilities-guide.txt": 24
+  },
+  "Gym inspection interval": {
+    "membership-terms.txt": 32,
+    "staff-manual.txt": 28
+  },
+  "Gym opening time": {
+    "membership-terms.txt": 21,
+    "visitor-faq.txt": 26
+  },
+  "Dance studio capacity": {
+    "staff-manual.txt": 31,
+    "facilities-guide.txt": 10
+  },
+  "Dance studio temperature": {
+    "visitor-faq.txt": 33,
+    "facilities-guide.txt": 23
+  },
+  "Dance studio inspection interval": {
+    "staff-manual.txt": 24,
+    "visitor-faq.txt": 6
+  },
+  "Dance studio opening time": {
+    "safety-policy.txt": 38,
+    "operations-handbook.txt": 11
+  },
+  "Library capacity": {
+    "operations-handbook.txt": 15,
+    "membership-terms.txt": 13
+  },
+  "Library booking fee": {
+    "operations-handbook.txt": 5,
+    "facilities-guide.txt": 19
+  },
+  "Library inspection interval": {
+    "staff-manual.txt": 6,
+    "operations-handbook.txt": 14
+  },
+  "Library lighting": {
+    "operations-handbook.txt": 28,
+    "visitor-faq.txt": 24
+  },
+  "Kitchen capacity": {
+    "safety-policy.txt": 6,
+    "membership-terms.txt": 24
+  },
+  "Kitchen booking fee": {
+    "facilities-guide.txt": 3,
+    "safety-policy.txt": 39
+  },
+  "Kitchen inspection interval": {
+    "staff-manual.txt": 36,
+    "safety-policy.txt": 3
+  },
+  "Kitchen lighting": {
+    "visitor-faq.txt": 23,
+    "safety-policy.txt": 28
+  },
+  "Cafe capacity": {
+    "facilities-guide.txt": 35,
+    "membership-terms.txt": 23
+  },
+  "Cafe booking fee": {
+    "membership-terms.txt": 38,
+    "staff-manual.txt": 11
+  },
+  "Cafe inspection interval": {
+    "visitor-faq.txt": 18,
+    "membership-terms.txt": 35
+  },
+  "Cafe opening time": {
+    "staff-manual.txt": 14,
+    "facilities-guide.txt": 25
+  },
+  "Car park capacity": {
+    "visitor-faq.txt": 17,
+    "facilities-guide.txt": 16
+  },
+  "Car park booking fee": {
+    "visitor-faq.txt": 16,
+    "staff-manual.txt": 2
+  },
+  "Car park inspection interval": {
+    "safety-policy.txt": 22,
+    "operations-handbook.txt": 39
+  },
+  "Car park opening time": {
+    "operations-handbook.txt": 16,
+    "membership-terms.txt": 26
+  },
+  "Garden crowding": {
+    "facilities-guide.txt": 4,
+    "operations-handbook.txt": 38
+  },
+  "Garden booking fee": {
+    "operations-handbook.txt": 33,
+    "staff-manual.txt": 7
+  },
+  "Garden inspection interval": {
+    "visitor-faq.txt": 19,
+    "operations-handbook.txt": 6
+  },
+  "Garden opening time": {
+    "safety-policy.txt": 24,
+    "membership-terms.txt": 18
+  },
+  "Climbing wall capacity": {
+    "safety-policy.txt": 26,
+    "facilities-guide.txt": 14
+  },
+  "Climbing wall booking fee": {
+    "staff-manual.txt": 3,
+    "safety-policy.txt": 15
+  },
+  "Climbing wall inspection interval": {
+    "safety-policy.txt": 23,
+    "visitor-faq.txt": 34
+  },
+  "Climbing wall opening time": {
+    "membership-terms.txt": 28,
+    "facilities-guide.txt": 26
+  },
+  "Music room capacity": {
+    "membership-terms.txt": 20,
+    "staff-manual.txt": 13
+  },
+  "Music room booking fee": {
+    "membership-terms.txt": 3,
+    "visitor-faq.txt": 4
+  },
+  "Music room inspection interval": {
+    "staff-manual.txt": 37,
+    "facilities-guide.txt": 37
+  },
+  "Music room opening time": {
+    "facilities-guide.txt": 29,
+    "visitor-faq.txt": 35
+  },
+  "Sports hall capacity": {
+    "staff-manual.txt": 23,
+    "visitor-faq.txt": 3
+  },
+  "Sports hall booking fee": {
+    "operations-handbook.txt": 22,
+    "safety-policy.txt": 10
+  },
+  "Sports hall noise": {
+    "membership-terms.txt": 34,
+    "operations-handbook.txt": 37
+  },
+  "Sports hall opening time": {
+    "facilities-guide.txt": 39,
+    "operations-handbook.txt": 31
+  },
+  "Tennis court capacity": {
+    "staff-manual.txt": 20,
+    "operations-handbook.txt": 32
+  },
+  "Tennis court booking fee": {
+    "operations-handbook.txt": 9,
+    "visitor-faq.txt": 28
+  },
+  "Tennis court inspection interval": {
+    "safety-policy.txt": 27,
+    "membership-terms.txt": 10
+  },
+  "Tennis court opening time": {
+    "facilities-guide.txt": 9,
+    "safety-policy.txt": 14
+  },
+  "Spa capacity": {
+    "safety-policy.txt": 2,
+    "staff-manual.txt": 26
+  },
+  "Spa booking fee": {
+    "safety-policy.txt": 4,
+    "visitor-faq.txt": 12
+  },
+  "Spa inspection interval": {
+    "facilities-guide.txt": 20,
+    "membership-terms.txt": 11
+  },
+  "Spa opening time": {
+    "staff-manual.txt": 19,
+    "membership-terms.txt": 2
+  },
+  "Locker room capacity": {
+    "membership-terms.txt": 9,
+    "visitor-faq.txt": 10
+  },
+  "Locker room booking fee": {
+    "staff-manual.txt": 12,
+    "facilities-guide.txt": 11
+  },
+  "Locker room inspection interval": {
+    "facilities-guide.txt": 18,
+    "visitor-faq.txt": 37
+  },
+  "Locker room opening time": {
+    "staff-manual.txt": 4,
+    "visitor-faq.txt": 5
+  },
+  "Creche capacity": {
+    "safety-policy.txt": 13,
+    "operations-handbook.txt": 27
+  },
+  "Creche booking fee": {
+    "operations-handbook.txt": 30,
+    "membership-terms.txt": 30
+  },
+  "Creche inspection interval": {
+    "facilities-guide.txt": 6,
+    "operations-handbook.txt": 17
+  },
+  "Creche opening time": {
+    "operations-handbook.txt": 4,
+    "staff-manual.txt": 5
+  },
+  "Art room capacity": {
+    "operations-handbook.txt": 24,
+    "visitor-faq.txt": 39
+  },
+  "Art room booking fee": {
+    "safety-policy.txt": 29,
+    "membership-terms.txt": 39
+  },
+  "Art room inspection interval": {
+    "facilities-guide.txt": 5,
+    "safety-policy.txt": 25
+  },
+  "Art room opening time": {
+    "staff-manual.txt": 33,
+    "safety-policy.txt": 37
+  },
+  "Meeting room capacity": {
+    "visitor-faq.txt": 11,
+    "safety-policy.txt": 8
+  },
+  "Meeting room booking fee": {
+    "membership-terms.txt": 22,
+    "facilities-guide.txt": 12
+  },
+  "Meeting room inspection interval": {
+    "staff-manual.txt": 18,
+    "membership-terms.txt": 14
+  },
+  "Meeting room opening time": {
+    "visitor-faq.txt": 31,
+    "membership-terms.txt": 8
+  },
+  "Bike store capacity": {
+    "facilities-guide.txt": 17,
+    "staff-manual.txt": 38
+  },
+  "Bike store booking fee": {
+    "facilities-guide.txt": 34,
+    "visitor-faq.txt": 7
+  },
+  "Bike store inspection interval": {
+    "staff-manual.txt": 9,
+    "visitor-faq.txt": 27
+  },
+  "Bike store lighting": {
+    "safety-policy.txt": 17,
+    "operations-handbook.txt": 26
+  },
+  "Roof terrace capacity": {
+    "membership-terms.txt": 36,
+    "operations-handbook.txt": 20
+  },
+  "Roof terrace booking fee": {
+    "operations-handbook.txt": 2,
+    "facilities-guide.txt": 27
+  },
+  "Roof terrace inspection interval": {
+    "staff-manual.txt": 21,
+    "operations-handbook.txt": 34
+  },
+  "Roof terrace opening time": {
+    "visitor-faq.txt": 22,
+    "operations-handbook.txt": 36
+  },
+  "Squash court capacity": {
+    "safety-policy.txt": 12,
+    "membership-terms.txt": 29
+  },
+  "Squash court booking fee": {
+    "safety-policy.txt": 21,
+    "facilities-guide.txt": 8
+  },
+  "Squash court inspection interval": {
+    "safety-policy.txt": 7,
+    "staff-manual.txt": 32
+  },
+  "Squash court opening time": {
+    "visitor-faq.txt": 25,
+    "safety-policy.txt": 16
+  },
+  "Games room capacity": {
+    "membership-terms.txt": 4,
+    "facilities-guide.txt": 28
+  },
+  "Games room booking fee": {
+    "staff-manual.txt": 16,
+    "membership-terms.txt": 37
+  },
+  "Games room inspection interval": {
+    "visitor-faq.txt": 21,
+    "membership-terms.txt": 31
+  },
+  "Games room lighting": {
+    "facilities-guide.txt": 33,
+    "staff-manual.txt": 10
+  },
+  "Reading room capacity": {
+    "visitor-faq.txt": 29,
+    "facilities-guide.txt": 38
+  },
+  "Reading room booking fee": {
+    "staff-manual.txt": 17,
+    "visitor-faq.txt": 2
+  },
+  "Reading room noise": {
+    "operations-handbook.txt": 21,
+    "safety-policy.txt": 30
+  },
+  "Reading room opening time": {
+    "membership-terms.txt": 33,
+    "operations-handbook.txt": 10
+  },
+  "Workshop capacity": {
+    "operations-handbook.txt": 19,
+    "facilities-guide.txt": 21
+  },
+  "Workshop booking fee": {
+    "operations-handbook.txt": 3,
+    "staff-manual.txt": 27
+  },
+  "Workshop inspection interval": {
+    "operations-handbook.txt": 8,
+    "visitor-faq.txt": 36
+  },
+  "Workshop opening time": {
+    "safety-policy.txt": 20,
+    "membership-terms.txt": 16
+  },
+  "Laundry capacity": {
+    "safety-policy.txt": 33,
+    "facilities-guide.txt": 22
+  },
+  "Laundry booking fee": {
+    "safety-policy.txt": 31,
+    "staff-manual.txt": 30
+  },
+  "Laundry inspection interval": {
+    "visitor-faq.txt": 9,
+    "safety-policy.txt": 5
+  },
+  "Laundry opening time": {
+    "facilities-guide.txt": 15,
+    "membership-terms.txt": 12
+  }
+}
