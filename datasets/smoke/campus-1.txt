@@ -1,0 +1,4 @@
+Capacity: Hall capacity is 120 seats.
+Opening: The hall opens on May 1, 2025.
+Parking: Scope staff: parking permits cost 40 dollars.
+Access: Version 1.0: access begins at 08:00.
