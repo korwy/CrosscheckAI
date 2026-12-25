@@ -1,0 +1,4 @@
+*.sh text eol=lf
+*.sqlite3 binary
+*.pdf binary
+*.mp4 binary
