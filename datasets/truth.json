@@ -1,0 +1,362 @@
+[
+  {
+    "left": "campus-1.txt",
+    "right": "campus-2.txt",
+    "topic": "Capacity",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "campus-1.txt",
+    "right": "campus-2.txt",
+    "topic": "Opening",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "campus-1.txt",
+    "right": "campus-2.txt",
+    "topic": "Parking",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "campus-1.txt",
+    "right": "campus-2.txt",
+    "topic": "Access",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "campus-1.txt",
+    "right": "campus-2.txt",
+    "topic": "Lighting",
+    "label": "AMBIGUOUS"
+  },
+  {
+    "left": "campus-1.txt",
+    "right": "campus-2.txt",
+    "topic": "Heating",
+    "label": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+    "left": "campus-1.txt",
+    "right": "campus-2.txt",
+    "topic": "Rental",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "campus-1.txt",
+    "right": "campus-2.txt",
+    "topic": "Storage",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "campus-1.txt",
+    "right": "campus-2.txt",
+    "topic": "Cleaning",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "campus-1.txt",
+    "right": "campus-2.txt",
+    "topic": "Booking",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "library-1.txt",
+    "right": "library-2.txt",
+    "topic": "Loans",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "library-1.txt",
+    "right": "library-2.txt",
+    "topic": "Fines",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "library-1.txt",
+    "right": "library-2.txt",
+    "topic": "Renewals",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "library-1.txt",
+    "right": "library-2.txt",
+    "topic": "Returns",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "library-1.txt",
+    "right": "library-2.txt",
+    "topic": "Noise",
+    "label": "AMBIGUOUS"
+  },
+  {
+    "left": "library-1.txt",
+    "right": "library-2.txt",
+    "topic": "Archives",
+    "label": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+    "left": "library-1.txt",
+    "right": "library-2.txt",
+    "topic": "Shelving",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "library-1.txt",
+    "right": "library-2.txt",
+    "topic": "Inventory",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "library-1.txt",
+    "right": "library-2.txt",
+    "topic": "Printing",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "library-1.txt",
+    "right": "library-2.txt",
+    "topic": "Catalog",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "transit-1.txt",
+    "right": "transit-2.txt",
+    "topic": "Fare",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "transit-1.txt",
+    "right": "transit-2.txt",
+    "topic": "Distance",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "transit-1.txt",
+    "right": "transit-2.txt",
+    "topic": "Bicycles",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "transit-1.txt",
+    "right": "transit-2.txt",
+    "topic": "Departures",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "transit-1.txt",
+    "right": "transit-2.txt",
+    "topic": "Comfort",
+    "label": "AMBIGUOUS"
+  },
+  {
+    "left": "transit-1.txt",
+    "right": "transit-2.txt",
+    "topic": "Inspections",
+    "label": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+    "left": "transit-1.txt",
+    "right": "transit-2.txt",
+    "topic": "Vehicles",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "transit-1.txt",
+    "right": "transit-2.txt",
+    "topic": "Launch",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "transit-1.txt",
+    "right": "transit-2.txt",
+    "topic": "Tickets",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "transit-1.txt",
+    "right": "transit-2.txt",
+    "topic": "Routes",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "garden-1.txt",
+    "right": "garden-2.txt",
+    "topic": "Water",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "garden-1.txt",
+    "right": "garden-2.txt",
+    "topic": "Plots",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "garden-1.txt",
+    "right": "garden-2.txt",
+    "topic": "Seeds",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "garden-1.txt",
+    "right": "garden-2.txt",
+    "topic": "Compost",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "garden-1.txt",
+    "right": "garden-2.txt",
+    "topic": "Shade",
+    "label": "AMBIGUOUS"
+  },
+  {
+    "left": "garden-1.txt",
+    "right": "garden-2.txt",
+    "topic": "Soil",
+    "label": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+    "left": "garden-1.txt",
+    "right": "garden-2.txt",
+    "topic": "Trees",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "garden-1.txt",
+    "right": "garden-2.txt",
+    "topic": "Harvest",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "garden-1.txt",
+    "right": "garden-2.txt",
+    "topic": "Fertilizer",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "garden-1.txt",
+    "right": "garden-2.txt",
+    "topic": "Irrigation",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "museum-1.txt",
+    "right": "museum-2.txt",
+    "topic": "Tickets",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "museum-1.txt",
+    "right": "museum-2.txt",
+    "topic": "Exhibits",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "museum-1.txt",
+    "right": "museum-2.txt",
+    "topic": "Tours",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "museum-1.txt",
+    "right": "museum-2.txt",
+    "topic": "Entry",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "museum-1.txt",
+    "right": "museum-2.txt",
+    "topic": "Crowds",
+    "label": "AMBIGUOUS"
+  },
+  {
+    "left": "museum-1.txt",
+    "right": "museum-2.txt",
+    "topic": "Insurance",
+    "label": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+    "left": "museum-1.txt",
+    "right": "museum-2.txt",
+    "topic": "Gallery",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "museum-1.txt",
+    "right": "museum-2.txt",
+    "topic": "Opening",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "museum-1.txt",
+    "right": "museum-2.txt",
+    "topic": "Photography",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "museum-1.txt",
+    "right": "museum-2.txt",
+    "topic": "Audio",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "festival-1.txt",
+    "right": "festival-2.txt",
+    "topic": "Attendance",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "festival-1.txt",
+    "right": "festival-2.txt",
+    "topic": "Stalls",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "festival-1.txt",
+    "right": "festival-2.txt",
+    "topic": "Admission",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "festival-1.txt",
+    "right": "festival-2.txt",
+    "topic": "Schedule",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "festival-1.txt",
+    "right": "festival-2.txt",
+    "topic": "Sound",
+    "label": "AMBIGUOUS"
+  },
+  {
+    "left": "festival-1.txt",
+    "right": "festival-2.txt",
+    "topic": "Refunds",
+    "label": "INSUFFICIENT_EVIDENCE"
+  },
+  {
+    "left": "festival-1.txt",
+    "right": "festival-2.txt",
+    "topic": "Stages",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "festival-1.txt",
+    "right": "festival-2.txt",
+    "topic": "Closing",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "festival-1.txt",
+    "right": "festival-2.txt",
+    "topic": "Food",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "festival-1.txt",
+    "right": "festival-2.txt",
+    "topic": "Tickets",
+    "label": "VERSION_DIFFERENCE"
+  }
+]

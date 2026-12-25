@@ -1,0 +1,10 @@
+Capacity: Hall capacity is 120 seats.
+Opening: The hall opens on May 1, 2025.
+Parking: Scope staff: parking permits cost 40 dollars.
+Access: Version 1.0: access begins at 08:00.
+Lighting: Lighting may be dim in the hall.
+Heating: Heating runs during winter.
+Rental: Rental costs 300 dollars.
+Storage: Storage contains 1,000 boxes.
+Cleaning: Scope weekday: cleaning starts at 18:00.
+Booking: Version 3.0: booking closes Friday.

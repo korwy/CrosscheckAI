@@ -1,0 +1,10 @@
+Attendance: Attendance is capped at 500 people.
+Stalls: Stalls number 25.00.
+Admission: Scope early: admission costs 10 dollars.
+Schedule: Version 1: schedule begins at noon.
+Sound: Sound may be loud near the stage.
+Refunds: Refunds are available before the event.
+Stages: Stages number 3.
+Closing: Closing is on 4 August 2025.
+Food: Scope vendors: food stalls close at 21:00.
+Tickets: Version 3: tickets go on sale Monday.

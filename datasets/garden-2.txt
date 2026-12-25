@@ -1,0 +1,10 @@
+Water: Water use is 95 liters daily.
+Plots: Plots number 1200.
+Seeds: Scope peppers: seeds are planted in April.
+Compost: Version 2: compost turns twice weekly.
+Shade: Shade is described as partial, but coverage is unclear.
+Soil: Soil testing frequency is not specified.
+Trees: Trees number 70.
+Harvest: Harvest starts on 2025-09-10.
+Fertilizer: Scope lawns: fertilizer is applied quarterly.
+Irrigation: Version 4: irrigation begins at 07:00.

@@ -1,0 +1,10 @@
+Fare: Fare costs 5 dollars.
+Distance: Distance is 12 kilometers.
+Bicycles: Scope weekends: bicycles are allowed after 08:00.
+Departures: Version 2: departures occur every 15 minutes.
+Comfort: Comfort is rated good, but the scale is unclear.
+Inspections: Inspection frequency is not specified.
+Vehicles: Vehicles number 34.
+Launch: Launch was on 2025-07-12.
+Tickets: Scope children: tickets cost 2 dollars.
+Routes: Version 6: routes include West.

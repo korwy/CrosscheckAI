@@ -1,0 +1,10 @@
+Water: Water use is 80 liters daily.
+Plots: Plots number 1,200.
+Seeds: Scope tomatoes: seeds are planted in March.
+Compost: Version 1: compost turns weekly.
+Shade: Shade may be substantial in summer.
+Soil: Soil is tested annually.
+Trees: Trees number 64.
+Harvest: Harvest starts on 10 September 2025.
+Fertilizer: Scope beds: fertilizer is applied monthly.
+Irrigation: Version 3: irrigation begins at 06:00.

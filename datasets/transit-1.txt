@@ -1,0 +1,10 @@
+Fare: Fare costs 4 dollars.
+Distance: Distance is 12.0 kilometers.
+Bicycles: Scope weekdays: bicycles are allowed after 10:00.
+Departures: Version 1: departures occur every 20 minutes.
+Comfort: Comfort may be high on quiet trips.
+Inspections: Inspections happen monthly.
+Vehicles: Vehicles number 30.
+Launch: Launch was on July 12, 2025.
+Tickets: Scope adults: tickets cost 4 dollars.
+Routes: Version 5: routes include East.

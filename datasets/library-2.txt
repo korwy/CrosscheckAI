@@ -1,0 +1,10 @@
+Loans: Loans last 14 days.
+Fines: Fines are 1.5 dollars per day.
+Renewals: Scope faculty: renewals are limited to four.
+Returns: Version 2: returns close at 19:00.
+Noise: Noise is described as moderate, but the measure is unclear.
+Archives: Archive hours are not specified.
+Shelving: Shelving has 48 aisles.
+Inventory: Inventory was counted on 2024-06-03.
+Printing: Scope visitors: printing costs 10 cents.
+Catalog: Version 3: catalog refreshes hourly.

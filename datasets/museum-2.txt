@@ -1,0 +1,10 @@
+Tickets: Tickets cost 20 dollars.
+Exhibits: Exhibits number 42.
+Tours: Scope afternoons: tours last 45 minutes.
+Entry: Version 2: entry closes at 17:00.
+Crowds: Crowds are called moderate, but the count is unclear.
+Insurance: Insurance limits are not specified.
+Gallery: Gallery has 14 rooms.
+Opening: Opening was on 2024-02-08.
+Photography: Scope vault: photography is prohibited.
+Audio: Version 3: audio supports French.
