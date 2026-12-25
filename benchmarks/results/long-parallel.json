@@ -1,0 +1,175 @@
+{
+  "provider": "codex",
+  "dataset": "long",
+  "modes": {
+    "parallel": [
+      {
+        "scores": {
+          "support": 30,
+          "correct": 18,
+          "accuracy": 0.6,
+          "micro": {
+            "precision": 1.0,
+            "recall": 0.6,
+            "f1": 0.75
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6667
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 0.5833,
+              "f1": 0.7368
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 0.25,
+              "f1": 0.4
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 0.25,
+              "f1": 0.4
+            }
+          },
+          "confusion": [
+            {
+              "expected": "AMBIGUOUS",
+              "predicted": "AMBIGUOUS",
+              "count": 1
+            },
+            {
+              "expected": "AMBIGUOUS",
+              "predicted": "MISSING",
+              "count": 1
+            },
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 8
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 7
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "MISSING",
+              "count": 5
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "MISSING",
+              "count": 3
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 1
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "MISSING",
+              "count": 3
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 1
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 7,
+          "false_positive": 0,
+          "false_negative": 5,
+          "precision": 1.0,
+          "recall": 0.5833,
+          "f1": 0.7368
+        },
+        "elapsed_seconds": 507.354,
+        "runs": [
+          {
+            "pair": [
+              "handbook-1.txt",
+              "handbook-2.txt"
+            ],
+            "state": "review",
+            "unverified_findings": 0,
+            "provider_attempts": 27,
+            "errors": [],
+            "metrics": {
+              "tokens": 513406,
+              "estimated_tokens": 0,
+              "observed_tokens": 513406,
+              "input_tokens": 423741,
+              "output_tokens": 89665,
+              "reserved_tokens": 0,
+              "elapsed_seconds": 507.256,
+              "task_seconds": 1714.332,
+              "critical_path_seconds": 171.171,
+              "critical_path": [
+                "extract-067909719b509de26041",
+                "repair-e264799e2c43e2eab276",
+                "match",
+                "verify-c48f88fb051979903fe3"
+              ],
+              "slack": {
+                "extract-a3e72f6d05bab27aba2a": 80.729,
+                "extract-b6e97a5428251e50c62c": 64.754,
+                "extract-067909719b509de26041": 0,
+                "extract-62c0ddd3cf1809a41363": 80.128,
+                "extract-aceb6294431a24fb741f": 88.95,
+                "extract-079fc1d51cda614cdd29": 75.735,
+                "extract-827cb09b8cbd2e74b4ce": 78.178,
+                "extract-a70d86efed0c95f8cf4c": 87.971,
+                "extract-4c79da290bc3747f69f0": 83.434,
+                "extract-de5f69d6b73243a067c7": 75.845,
+                "extract-164e14dbd7786ce8e118": 87.813,
+                "extract-46f8e5352b6fc8f7be22": 85.469,
+                "extract-5f9f95b44325fafc29c8": 70.609,
+                "extract-fd230ff95dcbdc40c374": 84.759,
+                "extract-a63662e7575b310febe4": 84.772,
+                "extract-94abb1915b6ebc3a66e1": 78.575,
+                "extract-abdb3b4c73803614d873": 89.462,
+                "extract-73b4f861daaee41455b7": 78.782,
+                "extract-0fa6c1dde4647f5daa4c": 77.799,
+                "extract-762862a62ba925f3c629": 88.84,
+                "extract-a3d4bf72659089e83f33": 110.174,
+                "extract-7128733fca20ec55a708": 78.685,
+                "extract-68baf2e0b22726a20a8b": 87.715,
+                "extract-15ad6cc3a8327524da12": 89.67,
+                "repair-e264799e2c43e2eab276": 0,
+                "match": 0,
+                "compare-c48f88fb051979903fe3": 0.236,
+                "verify-c48f88fb051979903fe3": 0
+              },
+              "counts": {
+                "pending": 0,
+                "running": 0,
+                "done": 28,
+                "failed": 0,
+                "blocked": 0
+              }
+            },
+            "stopped_by": null
+          }
+        ]
+      }
+    ]
+  }
+}

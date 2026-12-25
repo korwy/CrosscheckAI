@@ -1,0 +1,837 @@
+{
+  "provider": "codex",
+  "model": "gpt-6-luna",
+  "dataset": "smoke",
+  "pair_workers": 1,
+  "modes": {
+    "single": [
+      {
+        "scores": {
+          "support": 4,
+          "correct": 4,
+          "accuracy": 1.0,
+          "micro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 1
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 1
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 1
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 1
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "elapsed_seconds": 12.088,
+        "runs": [
+          {
+            "pair": [
+              "campus-1.txt",
+              "campus-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 1,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 11858,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 12.056,
+            "elapsed_seconds": 12.068
+          }
+        ]
+      },
+      {
+        "scores": {
+          "support": 4,
+          "correct": 4,
+          "accuracy": 1.0,
+          "micro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 1
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 1
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 1
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 1
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "elapsed_seconds": 11.46,
+        "runs": [
+          {
+            "pair": [
+              "campus-1.txt",
+              "campus-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 1,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 11854,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 11.425,
+            "elapsed_seconds": 11.438
+          }
+        ]
+      },
+      {
+        "scores": {
+          "support": 4,
+          "correct": 4,
+          "accuracy": 1.0,
+          "micro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 1
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 1
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 1
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 1
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "elapsed_seconds": 11.352,
+        "runs": [
+          {
+            "pair": [
+              "campus-1.txt",
+              "campus-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 1,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 11840,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 11.312,
+            "elapsed_seconds": 11.327
+          }
+        ]
+      }
+    ],
+    "sequential": [
+      {
+        "scores": {
+          "support": 4,
+          "correct": 4,
+          "accuracy": 1.0,
+          "micro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 1
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 1
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 1
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 1
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "elapsed_seconds": 36.372,
+        "runs": [
+          {
+            "pair": [
+              "campus-1.txt",
+              "campus-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 5,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 58170,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 22.385,
+            "elapsed_seconds": 36.216
+          }
+        ]
+      },
+      {
+        "scores": {
+          "support": 4,
+          "correct": 0,
+          "accuracy": 0.0,
+          "micro": {
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "CONSISTENT": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "CONTRADICTION": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "CONSISTENT",
+              "predicted": "MISSING",
+              "count": 1
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "MISSING",
+              "count": 1
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "MISSING",
+              "count": 1
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "MISSING",
+              "count": 1
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 1,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "elapsed_seconds": 12.914,
+        "runs": [
+          {
+            "pair": [
+              "campus-1.txt",
+              "campus-2.txt"
+            ],
+            "state": "failed",
+            "provider_attempts": 2,
+            "errors": [
+              "Claim lacks a valid source quotation"
+            ],
+            "unverified_findings": 0,
+            "observed_tokens": 22761,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 6.708,
+            "elapsed_seconds": 12.891
+          }
+        ]
+      },
+      {
+        "scores": {
+          "support": 4,
+          "correct": 4,
+          "accuracy": 1.0,
+          "micro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 1
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 1
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 1
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 1
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "elapsed_seconds": 27.67,
+        "runs": [
+          {
+            "pair": [
+              "campus-1.txt",
+              "campus-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 4,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 46690,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 14.072,
+            "elapsed_seconds": 27.647
+          }
+        ]
+      }
+    ],
+    "parallel": [
+      {
+        "scores": {
+          "support": 4,
+          "correct": 4,
+          "accuracy": 1.0,
+          "micro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 1
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 1
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 1
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 1
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "elapsed_seconds": 23.739,
+        "runs": [
+          {
+            "pair": [
+              "campus-1.txt",
+              "campus-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 5,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 58820,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 23.66,
+            "elapsed_seconds": 23.705
+          }
+        ]
+      },
+      {
+        "scores": {
+          "support": 4,
+          "correct": 0,
+          "accuracy": 0.0,
+          "micro": {
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "CONSISTENT": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "CONTRADICTION": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "CONSISTENT",
+              "predicted": "MISSING",
+              "count": 1
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "MISSING",
+              "count": 1
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "MISSING",
+              "count": 1
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "MISSING",
+              "count": 1
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 1,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "elapsed_seconds": 7.713,
+        "runs": [
+          {
+            "pair": [
+              "campus-1.txt",
+              "campus-2.txt"
+            ],
+            "state": "failed",
+            "provider_attempts": 2,
+            "errors": [
+              "Claim lacks a valid source quotation"
+            ],
+            "unverified_findings": 0,
+            "observed_tokens": 22794,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 7.676,
+            "elapsed_seconds": 7.69
+          }
+        ]
+      },
+      {
+        "scores": {
+          "support": 4,
+          "correct": 4,
+          "accuracy": 1.0,
+          "micro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 1
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 1
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 1
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 1
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "elapsed_seconds": 15.037,
+        "runs": [
+          {
+            "pair": [
+              "campus-1.txt",
+              "campus-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 4,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 46738,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 14.981,
+            "elapsed_seconds": 15.016
+          }
+        ]
+      }
+    ]
+  }
+}

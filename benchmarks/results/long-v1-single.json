@@ -1,0 +1,126 @@
+{
+  "provider": "codex",
+  "dataset": "long",
+  "modes": {
+    "single": [
+      {
+        "scores": {
+          "support": 30,
+          "correct": 0,
+          "accuracy": 0.0,
+          "micro": {
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "CONSISTENT": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "CONTRADICTION": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "AMBIGUOUS",
+              "predicted": "MISSING",
+              "count": 2
+            },
+            {
+              "expected": "CONSISTENT",
+              "predicted": "MISSING",
+              "count": 8
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "MISSING",
+              "count": 12
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "MISSING",
+              "count": 4
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "MISSING",
+              "count": 4
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 12,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "elapsed_seconds": 62.799,
+        "runs": [
+          {
+            "pair": [
+              "handbook-1.txt",
+              "handbook-2.txt"
+            ],
+            "state": "failed",
+            "unverified_findings": 0,
+            "provider_attempts": 1,
+            "errors": [
+              "Invalid Codex response"
+            ],
+            "metrics": {
+              "tokens": 573788,
+              "estimated_tokens": 573788,
+              "observed_tokens": 0,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "reserved_tokens": 0,
+              "elapsed_seconds": 62.768,
+              "task_seconds": 62.743,
+              "critical_path_seconds": 62.743,
+              "critical_path": [
+                "single"
+              ],
+              "slack": {
+                "single": 0
+              },
+              "counts": {
+                "pending": 0,
+                "running": 0,
+                "done": 0,
+                "failed": 1,
+                "blocked": 0
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "provider": "codex",
+  "dataset": "multi",
+  "together": true,
+  "modes": {
+    "single": [
+      {
+        "scores": {
+          "support": 24,
+          "correct": 17,
+          "accuracy": 0.7083,
+          "micro": {
+            "precision": 1.0,
+            "recall": 0.7083,
+            "f1": 0.8293
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 0.8333,
+              "f1": 0.9091
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 0.7,
+              "f1": 0.8235
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 0.6667,
+              "f1": 0.8
+            }
+          },
+          "confusion": [
+            {
+              "expected": "AMBIGUOUS",
+              "predicted": "MISSING",
+              "count": 2
+            },
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 5
+            },
+            {
+              "expected": "CONSISTENT",
+              "predicted": "MISSING",
+              "count": 1
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 7
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "MISSING",
+              "count": 3
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 3
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "MISSING",
+              "count": 1
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 2
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 7,
+          "false_positive": 0,
+          "false_negative": 3,
+          "precision": 1.0,
+          "recall": 0.7,
+          "f1": 0.8235
+        },
+        "elapsed_seconds": 85.448,
+        "runs": [
+          {
+            "documents": [
+              "facilities-guide.txt",
+              "membership-terms.txt",
+              "operations-handbook.txt",
+              "safety-policy.txt",
+              "staff-manual.txt",
+              "visitor-faq.txt"
+            ],
+            "state": "review",
+            "unverified_findings": 0,
+            "provider_attempts": 1,
+            "errors": [],
+            "metrics": {
+              "tokens": 161475,
+              "estimated_tokens": 0,
+              "observed_tokens": 161475,
+              "input_tokens": 156990,
+              "output_tokens": 4485,
+              "reserved_tokens": 0,
+              "elapsed_seconds": 85.395,
+              "task_seconds": 85.366,
+              "critical_path_seconds": 85.366,
+              "critical_path": [
+                "single"
+              ],
+              "slack": {
+                "single": 0
+              },
+              "counts": {
+                "pending": 0,
+                "running": 0,
+                "done": 1,
+                "failed": 0,
+                "blocked": 0
+              }
+            },
+            "stopped_by": null
+          }
+        ]
+      }
+    ]
+  }
+}

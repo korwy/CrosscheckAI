@@ -1,0 +1,130 @@
+{
+  "provider": "codex",
+  "dataset": "long",
+  "modes": {
+    "single": [
+      {
+        "scores": {
+          "support": 30,
+          "correct": 29,
+          "accuracy": 0.9667,
+          "micro": {
+            "precision": 1.0,
+            "recall": 0.9667,
+            "f1": 0.9831
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 0.9167,
+              "f1": 0.9565
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "AMBIGUOUS",
+              "predicted": "AMBIGUOUS",
+              "count": 2
+            },
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 8
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 11
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "MISSING",
+              "count": 1
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 4
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 4
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 11,
+          "false_positive": 0,
+          "false_negative": 1,
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565
+        },
+        "elapsed_seconds": 67.107,
+        "runs": [
+          {
+            "pair": [
+              "handbook-1.txt",
+              "handbook-2.txt"
+            ],
+            "state": "review",
+            "unverified_findings": 0,
+            "provider_attempts": 1,
+            "errors": [],
+            "metrics": {
+              "tokens": 96638,
+              "estimated_tokens": 0,
+              "observed_tokens": 96638,
+              "input_tokens": 93151,
+              "output_tokens": 3487,
+              "reserved_tokens": 0,
+              "elapsed_seconds": 67.027,
+              "task_seconds": 67.005,
+              "critical_path_seconds": 67.005,
+              "critical_path": [
+                "single"
+              ],
+              "slack": {
+                "single": 0
+              },
+              "counts": {
+                "pending": 0,
+                "running": 0,
+                "done": 1,
+                "failed": 0,
+                "blocked": 0
+              }
+            },
+            "stopped_by": null
+          }
+        ]
+      }
+    ]
+  }
+}

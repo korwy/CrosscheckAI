@@ -1,0 +1,132 @@
+{
+  "provider": "codex",
+  "dataset": "multi",
+  "together": true,
+  "modes": {
+    "single": [
+      {
+        "scores": {
+          "support": 24,
+          "correct": 0,
+          "accuracy": 0.0,
+          "micro": {
+            "precision": 0,
+            "recall": 0.0,
+            "f1": 0
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "CONSISTENT": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "CONTRADICTION": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "AMBIGUOUS",
+              "predicted": "MISSING",
+              "count": 2
+            },
+            {
+              "expected": "CONSISTENT",
+              "predicted": "MISSING",
+              "count": 6
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "MISSING",
+              "count": 10
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "MISSING",
+              "count": 3
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "MISSING",
+              "count": 3
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 10,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "elapsed_seconds": 60.136,
+        "runs": [
+          {
+            "documents": [
+              "facilities-guide.txt",
+              "membership-terms.txt",
+              "operations-handbook.txt",
+              "safety-policy.txt",
+              "staff-manual.txt",
+              "visitor-faq.txt"
+            ],
+            "state": "failed",
+            "unverified_findings": 0,
+            "provider_attempts": 1,
+            "errors": [
+              "Invalid Codex response for single task (ValueError: Spans must be ordered within the selected section). The output did not match the required structure or cited source spans that do not exist. Resume the run to retry this task, or split the input into smaller documents."
+            ],
+            "metrics": {
+              "tokens": 926490,
+              "estimated_tokens": 926490,
+              "observed_tokens": 0,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "reserved_tokens": 0,
+              "elapsed_seconds": 60.102,
+              "task_seconds": 60.068,
+              "critical_path_seconds": 60.068,
+              "critical_path": [
+                "single"
+              ],
+              "slack": {
+                "single": 0
+              },
+              "counts": {
+                "pending": 0,
+                "running": 0,
+                "done": 0,
+                "failed": 1,
+                "blocked": 0
+              }
+            },
+            "stopped_by": null
+          }
+        ]
+      }
+    ]
+  }
+}

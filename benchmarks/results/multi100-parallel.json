@@ -1,0 +1,203 @@
+{
+  "provider": "codex",
+  "dataset": "multi100",
+  "together": true,
+  "modes": {
+    "parallel": [
+      {
+        "scores": {
+          "support": 100,
+          "correct": 92,
+          "accuracy": 0.92,
+          "micro": {
+            "precision": 0.6093,
+            "recall": 0.92,
+            "f1": 0.7331
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "CONSISTENT": {
+              "precision": 0.7576,
+              "recall": 1.0,
+              "f1": 0.8621
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 0.2273,
+              "recall": 1.0,
+              "f1": 0.3704
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "AMBIGUOUS",
+              "predicted": "CONSISTENT",
+              "count": 8
+            },
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 25
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 40
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 15
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 12
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 40,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "elapsed_seconds": 1111.284,
+        "runs": [
+          {
+            "documents": [
+              "facilities-guide.txt",
+              "membership-terms.txt",
+              "operations-handbook.txt",
+              "safety-policy.txt",
+              "staff-manual.txt",
+              "visitor-faq.txt"
+            ],
+            "state": "review",
+            "unverified_findings": 0,
+            "provider_attempts": 72,
+            "errors": [],
+            "metrics": {
+              "tokens": 1452345,
+              "estimated_tokens": 121064,
+              "observed_tokens": 1331281,
+              "input_tokens": 1158349,
+              "output_tokens": 172932,
+              "reserved_tokens": 0,
+              "elapsed_seconds": 1111.054,
+              "task_seconds": 3689.705,
+              "critical_path_seconds": 500.181,
+              "critical_path": [
+                "extract-665f9988d3b1b8e0d038",
+                "match",
+                "compare-b0c715451c2a83502e6b"
+              ],
+              "slack": {
+                "extract-36297d8d4a8a0543759f": 79.812,
+                "extract-b36229e6a738cad7a3d6": 70.751,
+                "extract-56604564a589dfc68616": 82.656,
+                "extract-ae7832481c7990a72b36": 80.243,
+                "extract-f6011c932d24ed77650e": 66.854,
+                "extract-dbed3c0818b8873ed30b": 82.538,
+                "extract-d615ca50f35bae715220": 117.035,
+                "extract-f967742d45335f34a93f": 81.01,
+                "extract-b57fed6b5d50910b264c": 77.916,
+                "extract-f71d554d21ebc7777e25": 79.201,
+                "extract-4af7a8983664bd2e7bfb": 81.204,
+                "extract-cc623e1314bfb095c7f7": 79.874,
+                "extract-a26f24ac4bfa0149ac3f": 63.504,
+                "extract-7ec575f4f26b80a087e3": 100.825,
+                "extract-74b456a0cfbf0d925ecc": 82.138,
+                "extract-f3f30dd2eeb8571827af": 76.733,
+                "extract-b3eef67ee98f88855e1e": 77.388,
+                "extract-283b5d19fef1b07e3d8a": 81.991,
+                "extract-22cbf6bef435da823292": 69.344,
+                "extract-3a863148267b4a4edede": 79.287,
+                "extract-7c415fc1fc9013f1bc1c": 76.684,
+                "extract-e03ac2277f7aa428e614": 67.332,
+                "extract-3e40db59698bfebb9b54": 58.192,
+                "extract-8ae28cc82b562c508e15": 77.106,
+                "extract-45f8b28bb059af091391": 77.893,
+                "extract-b0e367943fc0e9d09ce8": 72.57,
+                "extract-3ac35cda59032af86578": 65.298,
+                "extract-72c6e2a42d34e4699bbf": 91.497,
+                "extract-801e3405c6e4d01b1090": 67.984,
+                "extract-f2e4affc5a5f4ed47798": 60.85,
+                "extract-665f9988d3b1b8e0d038": 0,
+                "extract-afd0dd21bb4c545d8f2e": 70.841,
+                "extract-ca2dd0d52ef820629e2f": 65.581,
+                "extract-b0828d530b2d9c3982e3": 94.915,
+                "extract-f914488eb998863fa4b9": 77.162,
+                "extract-bc02eb53a36b49b7a559": 74.575,
+                "extract-17b548ae085f66bae46a": 76.813,
+                "extract-5822a8281039467c1a74": 75.012,
+                "extract-a0ef7d5c9a76e7cfe222": 84.237,
+                "extract-7f262aad19df17dbbe05": 68.504,
+                "extract-dec1a5e36ddb900a583f": 129.514,
+                "match": 0,
+                "compare-b0c715451c2a83502e6b": 0,
+                "verify-b0c715451c2a83502e6b": 299.671,
+                "compare-daafdf40efff350d1344": 297.967,
+                "verify-daafdf40efff350d1344": 297.995,
+                "compare-32a30b7c8e7c6b6e107f": 300.788,
+                "verify-32a30b7c8e7c6b6e107f": 300.495,
+                "compare-ce000ed3a676766eda31": 299.914,
+                "verify-ce000ed3a676766eda31": 300.728,
+                "compare-7d08476b19de52021ab0": 300.811,
+                "verify-7d08476b19de52021ab0": 300.143,
+                "compare-d77c2ac60afe93d2d498": 299.282,
+                "verify-d77c2ac60afe93d2d498": 298.33,
+                "compare-db0fa39aed39d14be2e8": 300.721,
+                "verify-db0fa39aed39d14be2e8": 300.459,
+                "compare-a3629aa314f524615648": 299.044,
+                "verify-a3629aa314f524615648": 297.552,
+                "compare-1992d4fe8b3e98900cb2": 302.114,
+                "verify-1992d4fe8b3e98900cb2": 301.105,
+                "compare-7b32c6575a0216ab4e1a": 272.375,
+                "verify-7b32c6575a0216ab4e1a": 264.601,
+                "compare-f70a60f1712a42ee600d": 301.483,
+                "verify-f70a60f1712a42ee600d": 300.631,
+                "compare-50cc34cf537948dc9cf6": 299.869,
+                "verify-50cc34cf537948dc9cf6": 299.527,
+                "compare-9e5a82850d2773d2301d": 275.991,
+                "verify-9e5a82850d2773d2301d": 277.548,
+                "compare-13288a831e6cf05e23e1": 300.038,
+                "verify-13288a831e6cf05e23e1": 299.439,
+                "compare-034b7996bc7d9afd3bc7": 299.54,
+                "verify-034b7996bc7d9afd3bc7": 296.336
+              },
+              "counts": {
+                "pending": 0,
+                "running": 0,
+                "done": 72,
+                "failed": 0,
+                "blocked": 0
+              }
+            },
+            "stopped_by": null
+          }
+        ]
+      }
+    ]
+  }
+}

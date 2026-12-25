@@ -1,0 +1,286 @@
+{
+  "provider": "mock",
+  "dataset": "datasets",
+  "revision": "33dc088",
+  "modes": {
+    "single": {
+      "scores": {
+        "support": 60,
+        "correct": 60,
+        "accuracy": 1.0,
+        "micro": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "per_label": {
+          "AMBIGUOUS": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CONSISTENT": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CONTRADICTION": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "SCOPE_DIFFERENCE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "VERSION_DIFFERENCE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "confusion": [
+          {
+            "expected": "AMBIGUOUS",
+            "predicted": "AMBIGUOUS",
+            "count": 6
+          },
+          {
+            "expected": "CONSISTENT",
+            "predicted": "CONSISTENT",
+            "count": 12
+          },
+          {
+            "expected": "CONTRADICTION",
+            "predicted": "CONTRADICTION",
+            "count": 12
+          },
+          {
+            "expected": "INSUFFICIENT_EVIDENCE",
+            "predicted": "INSUFFICIENT_EVIDENCE",
+            "count": 6
+          },
+          {
+            "expected": "SCOPE_DIFFERENCE",
+            "predicted": "SCOPE_DIFFERENCE",
+            "count": 12
+          },
+          {
+            "expected": "VERSION_DIFFERENCE",
+            "predicted": "VERSION_DIFFERENCE",
+            "count": 12
+          }
+        ]
+      },
+      "contradiction": {
+        "true_positive": 12,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "elapsed_seconds": 0.172,
+      "states": [
+        "review",
+        "review",
+        "review",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    "sequential": {
+      "scores": {
+        "support": 60,
+        "correct": 60,
+        "accuracy": 1.0,
+        "micro": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "per_label": {
+          "AMBIGUOUS": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CONSISTENT": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CONTRADICTION": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "SCOPE_DIFFERENCE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "VERSION_DIFFERENCE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "confusion": [
+          {
+            "expected": "AMBIGUOUS",
+            "predicted": "AMBIGUOUS",
+            "count": 6
+          },
+          {
+            "expected": "CONSISTENT",
+            "predicted": "CONSISTENT",
+            "count": 12
+          },
+          {
+            "expected": "CONTRADICTION",
+            "predicted": "CONTRADICTION",
+            "count": 12
+          },
+          {
+            "expected": "INSUFFICIENT_EVIDENCE",
+            "predicted": "INSUFFICIENT_EVIDENCE",
+            "count": 6
+          },
+          {
+            "expected": "SCOPE_DIFFERENCE",
+            "predicted": "SCOPE_DIFFERENCE",
+            "count": 12
+          },
+          {
+            "expected": "VERSION_DIFFERENCE",
+            "predicted": "VERSION_DIFFERENCE",
+            "count": 12
+          }
+        ]
+      },
+      "contradiction": {
+        "true_positive": 12,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "elapsed_seconds": 0.318,
+      "states": [
+        "review",
+        "review",
+        "review",
+        "review",
+        "review",
+        "review"
+      ]
+    },
+    "parallel": {
+      "scores": {
+        "support": 60,
+        "correct": 60,
+        "accuracy": 1.0,
+        "micro": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "per_label": {
+          "AMBIGUOUS": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CONSISTENT": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "CONTRADICTION": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "SCOPE_DIFFERENCE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "VERSION_DIFFERENCE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "confusion": [
+          {
+            "expected": "AMBIGUOUS",
+            "predicted": "AMBIGUOUS",
+            "count": 6
+          },
+          {
+            "expected": "CONSISTENT",
+            "predicted": "CONSISTENT",
+            "count": 12
+          },
+          {
+            "expected": "CONTRADICTION",
+            "predicted": "CONTRADICTION",
+            "count": 12
+          },
+          {
+            "expected": "INSUFFICIENT_EVIDENCE",
+            "predicted": "INSUFFICIENT_EVIDENCE",
+            "count": 6
+          },
+          {
+            "expected": "SCOPE_DIFFERENCE",
+            "predicted": "SCOPE_DIFFERENCE",
+            "count": 12
+          },
+          {
+            "expected": "VERSION_DIFFERENCE",
+            "predicted": "VERSION_DIFFERENCE",
+            "count": 12
+          }
+        ]
+      },
+      "contradiction": {
+        "true_positive": 12,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "elapsed_seconds": 0.317,
+      "states": [
+        "review",
+        "review",
+        "review",
+        "review",
+        "review",
+        "review"
+      ]
+    }
+  }
+}

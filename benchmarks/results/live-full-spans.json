@@ -1,0 +1,544 @@
+{
+  "provider": "codex",
+  "model": "gpt-6-luna",
+  "dataset": "datasets",
+  "pair_workers": 3,
+  "modes": {
+    "single": [
+      {
+        "scores": {
+          "support": 60,
+          "correct": 60,
+          "accuracy": 1.0,
+          "micro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "AMBIGUOUS",
+              "predicted": "AMBIGUOUS",
+              "count": 6
+            },
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 12
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 12
+            },
+            {
+              "expected": "INSUFFICIENT_EVIDENCE",
+              "predicted": "INSUFFICIENT_EVIDENCE",
+              "count": 6
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 12
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 12
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 12,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "elapsed_seconds": 44.686,
+        "runs": [
+          {
+            "pair": [
+              "campus-1.txt",
+              "campus-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 1,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 12958,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 22.097,
+            "elapsed_seconds": 22.12
+          },
+          {
+            "pair": [
+              "library-1.txt",
+              "library-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 1,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 12885,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 21.036,
+            "elapsed_seconds": 21.05
+          },
+          {
+            "pair": [
+              "transit-1.txt",
+              "transit-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 1,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 12902,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 21.42,
+            "elapsed_seconds": 21.436
+          },
+          {
+            "pair": [
+              "garden-1.txt",
+              "garden-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 1,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 12878,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 21.866,
+            "elapsed_seconds": 21.879
+          },
+          {
+            "pair": [
+              "museum-1.txt",
+              "museum-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 1,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 12931,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 22.17,
+            "elapsed_seconds": 22.182
+          },
+          {
+            "pair": [
+              "festival-1.txt",
+              "festival-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 1,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 12946,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 22.458,
+            "elapsed_seconds": 22.499
+          }
+        ]
+      }
+    ],
+    "sequential": [
+      {
+        "scores": {
+          "support": 60,
+          "correct": 49,
+          "accuracy": 0.8167,
+          "micro": {
+            "precision": 1.0,
+            "recall": 0.8167,
+            "f1": 0.8991
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 1.0,
+              "recall": 0.1667,
+              "f1": 0.2857
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "AMBIGUOUS",
+              "predicted": "MISSING",
+              "count": 6
+            },
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 12
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 12
+            },
+            {
+              "expected": "INSUFFICIENT_EVIDENCE",
+              "predicted": "INSUFFICIENT_EVIDENCE",
+              "count": 1
+            },
+            {
+              "expected": "INSUFFICIENT_EVIDENCE",
+              "predicted": "MISSING",
+              "count": 5
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 12
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 12
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 12,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "elapsed_seconds": 198.244,
+        "runs": [
+          {
+            "pair": [
+              "campus-1.txt",
+              "campus-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 5,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 48987,
+            "estimated_tokens": 72422,
+            "critical_path_seconds": 141.271,
+            "elapsed_seconds": 160.4
+          },
+          {
+            "pair": [
+              "library-1.txt",
+              "library-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 4,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 48969,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 21.124,
+            "elapsed_seconds": 40.799
+          },
+          {
+            "pair": [
+              "transit-1.txt",
+              "transit-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 4,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 48967,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 20.653,
+            "elapsed_seconds": 40.088
+          },
+          {
+            "pair": [
+              "garden-1.txt",
+              "garden-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 5,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 48842,
+            "estimated_tokens": 66510,
+            "critical_path_seconds": 139.514,
+            "elapsed_seconds": 158.106
+          },
+          {
+            "pair": [
+              "museum-1.txt",
+              "museum-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 4,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 47641,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 20.46,
+            "elapsed_seconds": 39.635
+          },
+          {
+            "pair": [
+              "festival-1.txt",
+              "festival-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 4,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 49339,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 22.806,
+            "elapsed_seconds": 43.493
+          }
+        ]
+      }
+    ],
+    "parallel": [
+      {
+        "scores": {
+          "support": 60,
+          "correct": 50,
+          "accuracy": 0.8333,
+          "micro": {
+            "precision": 1.0,
+            "recall": 0.8333,
+            "f1": 0.9091
+          },
+          "per_label": {
+            "AMBIGUOUS": {
+              "precision": 1.0,
+              "recall": 0.1667,
+              "f1": 0.2857
+            },
+            "CONSISTENT": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CONTRADICTION": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "INSUFFICIENT_EVIDENCE": {
+              "precision": 1.0,
+              "recall": 0.1667,
+              "f1": 0.2857
+            },
+            "SCOPE_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "VERSION_DIFFERENCE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "confusion": [
+            {
+              "expected": "AMBIGUOUS",
+              "predicted": "AMBIGUOUS",
+              "count": 1
+            },
+            {
+              "expected": "AMBIGUOUS",
+              "predicted": "MISSING",
+              "count": 5
+            },
+            {
+              "expected": "CONSISTENT",
+              "predicted": "CONSISTENT",
+              "count": 12
+            },
+            {
+              "expected": "CONTRADICTION",
+              "predicted": "CONTRADICTION",
+              "count": 12
+            },
+            {
+              "expected": "INSUFFICIENT_EVIDENCE",
+              "predicted": "INSUFFICIENT_EVIDENCE",
+              "count": 1
+            },
+            {
+              "expected": "INSUFFICIENT_EVIDENCE",
+              "predicted": "MISSING",
+              "count": 5
+            },
+            {
+              "expected": "SCOPE_DIFFERENCE",
+              "predicted": "SCOPE_DIFFERENCE",
+              "count": 12
+            },
+            {
+              "expected": "VERSION_DIFFERENCE",
+              "predicted": "VERSION_DIFFERENCE",
+              "count": 12
+            }
+          ]
+        },
+        "contradiction": {
+          "true_positive": 12,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "elapsed_seconds": 182.36,
+        "runs": [
+          {
+            "pair": [
+              "campus-1.txt",
+              "campus-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 4,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 47759,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 21.617,
+            "elapsed_seconds": 21.66
+          },
+          {
+            "pair": [
+              "library-1.txt",
+              "library-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 4,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 48958,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 21.109,
+            "elapsed_seconds": 21.149
+          },
+          {
+            "pair": [
+              "transit-1.txt",
+              "transit-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 5,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 49007,
+            "estimated_tokens": 72392,
+            "critical_path_seconds": 141.044,
+            "elapsed_seconds": 141.201
+          },
+          {
+            "pair": [
+              "garden-1.txt",
+              "garden-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 4,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 48847,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 19.426,
+            "elapsed_seconds": 19.46
+          },
+          {
+            "pair": [
+              "museum-1.txt",
+              "museum-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 4,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 48859,
+            "estimated_tokens": 0,
+            "critical_path_seconds": 19.868,
+            "elapsed_seconds": 19.895
+          },
+          {
+            "pair": [
+              "festival-1.txt",
+              "festival-2.txt"
+            ],
+            "state": "review",
+            "provider_attempts": 5,
+            "errors": [],
+            "unverified_findings": 0,
+            "observed_tokens": 49571,
+            "estimated_tokens": 66548,
+            "critical_path_seconds": 141.539,
+            "elapsed_seconds": 141.68
+          }
+        ]
+      }
+    ]
+  },
+  "revision": "33dc088",
+  "provider_sha256": "cd802459da423ca3c451199e728bb32975fd08f442fcac0c122bd14103250aae"
+}
