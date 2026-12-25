@@ -40,7 +40,8 @@ def workspace(tmp_path, monkeypatch):
     monkeypatch.setattr(runtime, "run", lambda *a, **kw: pytest.fail("Unexpected analysis"))
     # Keep resource state local to each test.
     monkeypatch.setattr(st, "cache_resource", lambda fn: fn)
-    app = AppTest.from_file(str(UI))
+    # Allow for Streamlit startup on a cold runner, as in the full review test.
+    app = AppTest.from_file(str(UI), default_timeout=20)
     app.session_state["selected_work"] = str(tmp_path)
     return app, data
 
