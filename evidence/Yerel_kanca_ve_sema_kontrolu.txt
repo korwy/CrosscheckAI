@@ -1,0 +1,14 @@
+Historical checks from the recorded version. For the revised build see Test_sonuclari.txt.
+
+10 development hook tests + 1 isolated provider test passed by direct invocation
+Application pre_tool_use 0 
+Application pre_tool_use 2 Provider invocation denied by policy.
+Application stop 2 Export requires verified findings and completed human review.
+Application stop 0 
+Resolved {'doc': 'campus-1.txt', 'ref': 'paragraph:1', 'quote': 'Capacity: Hall capacity is 120 seats.', 'topic': 'Capacity'}
+Expected error Unknown document section or span
+[('CONSISTENT', True, 'Opening: The hall opens on May 1, 2025.'), ('CONTRADICTION', True, 'Capacity: Hall capacity is 100 seats.'), ('SCOPE_DIFFERENCE', True, 'Parking: Scope students: parking permits cost 20 dollars.'), ('VERSION_DIFFERENCE', True, 'Access: Version 1.0: access begins at 08:00.')]
+Gate blocked pending report.
+Tested report with simulated approvals for 4 fixtures.
+Resume reuses completed work.
+Time 186.911 197.864 927.698
