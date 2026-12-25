@@ -1,0 +1,146 @@
+[
+  {
+    "left": "facilities-guide.txt",
+    "right": "safety-policy.txt",
+    "topic": "Pool capacity",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "facilities-guide.txt",
+    "topic": "Locker rental fee",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "staff-manual.txt",
+    "topic": "Fire drill frequency",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Guest pass limit",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Kitchen opening time",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Library loan period",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "operations-handbook.txt",
+    "topic": "First aid kit checks",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Lost property retention",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "staff-manual.txt",
+    "right": "operations-handbook.txt",
+    "topic": "Staff break length",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Sauna session length",
+    "label": "CONTRADICTION"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "membership-terms.txt",
+    "topic": "Annual closure date",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "staff-manual.txt",
+    "topic": "Studio temperature",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "safety-policy.txt",
+    "topic": "Climbing wall height",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "visitor-faq.txt",
+    "right": "staff-manual.txt",
+    "topic": "Evening closing time",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "staff-manual.txt",
+    "topic": "Membership renewal date",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "safety-policy.txt",
+    "topic": "Water tank volume",
+    "label": "CONSISTENT"
+  },
+  {
+    "left": "membership-terms.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Parking permit price",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Pool opening hours",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "staff-manual.txt",
+    "topic": "Cleaning start time",
+    "label": "SCOPE_DIFFERENCE"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Entrance access time",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "membership-terms.txt",
+    "topic": "Booking cutoff",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "safety-policy.txt",
+    "right": "staff-manual.txt",
+    "topic": "Visitor sign-in method",
+    "label": "VERSION_DIFFERENCE"
+  },
+  {
+    "left": "facilities-guide.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Music room acoustics",
+    "label": "AMBIGUOUS"
+  },
+  {
+    "left": "operations-handbook.txt",
+    "right": "visitor-faq.txt",
+    "topic": "Garden shade",
+    "label": "AMBIGUOUS"
+  }
+]

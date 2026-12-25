@@ -1,0 +1,98 @@
+{
+  "Pool capacity": {
+    "facilities-guide.txt": 30,
+    "safety-policy.txt": 31
+  },
+  "Locker rental fee": {
+    "membership-terms.txt": 29,
+    "facilities-guide.txt": 26
+  },
+  "Fire drill frequency": {
+    "safety-policy.txt": 4,
+    "staff-manual.txt": 35
+  },
+  "Guest pass limit": {
+    "membership-terms.txt": 9,
+    "visitor-faq.txt": 22
+  },
+  "Kitchen opening time": {
+    "operations-handbook.txt": 33,
+    "visitor-faq.txt": 9
+  },
+  "Library loan period": {
+    "membership-terms.txt": 7,
+    "operations-handbook.txt": 32
+  },
+  "First aid kit checks": {
+    "safety-policy.txt": 33,
+    "operations-handbook.txt": 4
+  },
+  "Lost property retention": {
+    "operations-handbook.txt": 19,
+    "visitor-faq.txt": 12
+  },
+  "Staff break length": {
+    "staff-manual.txt": 10,
+    "operations-handbook.txt": 15
+  },
+  "Sauna session length": {
+    "facilities-guide.txt": 13,
+    "visitor-faq.txt": 29
+  },
+  "Annual closure date": {
+    "operations-handbook.txt": 37,
+    "membership-terms.txt": 25
+  },
+  "Studio temperature": {
+    "facilities-guide.txt": 6,
+    "staff-manual.txt": 38
+  },
+  "Climbing wall height": {
+    "facilities-guide.txt": 4,
+    "safety-policy.txt": 26
+  },
+  "Evening closing time": {
+    "visitor-faq.txt": 24,
+    "staff-manual.txt": 29
+  },
+  "Membership renewal date": {
+    "membership-terms.txt": 16,
+    "staff-manual.txt": 25
+  },
+  "Water tank volume": {
+    "operations-handbook.txt": 11,
+    "safety-policy.txt": 17
+  },
+  "Parking permit price": {
+    "membership-terms.txt": 35,
+    "visitor-faq.txt": 11
+  },
+  "Pool opening hours": {
+    "facilities-guide.txt": 29,
+    "visitor-faq.txt": 27
+  },
+  "Cleaning start time": {
+    "operations-handbook.txt": 35,
+    "staff-manual.txt": 3
+  },
+  "Entrance access time": {
+    "safety-policy.txt": 24,
+    "visitor-faq.txt": 34
+  },
+  "Booking cutoff": {
+    "facilities-guide.txt": 24,
+    "membership-terms.txt": 14
+  },
+  "Visitor sign-in method": {
+    "safety-policy.txt": 32,
+    "staff-manual.txt": 8
+  },
+  "Music room acoustics": {
+    "facilities-guide.txt": 17,
+    "visitor-faq.txt": 20
+  },
+  "Garden shade": {
+    "operations-handbook.txt": 29,
+    "visitor-faq.txt": 25
+  }
+}
