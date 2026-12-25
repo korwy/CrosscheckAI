@@ -30,4 +30,21 @@ The critical path runs through extract-aeab8b0989e6d80a0c35 → match → verify
 
 The workers used 308,423 input tokens and 47,669 output tokens, totaling 356,092 against an 8,000,000 token admission budget. The archived configuration allowed 128 tasks and 256 calls.
 
-The local SQLite archive stores the original task results and decisions. This repository includes the schedule and aggregate metrics only. The [metrics summary](../evidence/google-metrics.json) comes from [the timing calculation](../claimscope/metrics.py). This file is a human-readable snapshot of the historical run. The application resumes from SQLite.
+## Inspect the archived run
+
+The [SQLite database](../evidence/archive/google/claimscope.sqlite3) contains the original task results, source passages and recorded decisions. The two source excerpts are the [2023 core PDF](../datasets/demo/google-emissions/google-emissions-core-2023.pdf) and the [2024 core PDF](../datasets/demo/google-emissions/google-emissions-core-2024.pdf). The [metrics summary](../evidence/google-metrics.json) uses the [timing calculation](../claimscope/metrics.py).
+
+To preserve the recorded state, copy the database to a new directory before opening it in CrosscheckAI. In a read-only SQLite viewer, the following queries show how the task count differs from the number of recorded approvals.
+
+```sql
+SELECT kind, status, COUNT(*) AS task_count, SUM(tokens) AS tokens
+FROM tasks
+GROUP BY kind, status
+ORDER BY kind, status;
+
+SELECT decision, COUNT(*) AS recorded_decisions
+FROM decisions
+GROUP BY decision;
+```
+
+The task counts sum to 15 and the token counts sum to 356,092. The decisions table has three approvals. The 162 findings without recorded decisions still require review.
